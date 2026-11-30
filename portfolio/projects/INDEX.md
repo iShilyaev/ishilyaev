@@ -15,6 +15,11 @@
 | ByggExp Public Website | [Русский](byggexp-website/README.md) · [English](byggexp-website/README.en.md) | Team frontend development, Next.js landing page integration, login and company registration, multilingual blog, article and SEO administration, automated VPS deployment with health checks and rollback; May–July 2026 |
 | Dating — Telegram Mini App | [Русский](dating-mini-app/README.md) · [English](dating-mini-app/README.en.md) | Primary frontend development, Telegram integration, onboarding, dating feed and filters, profiles, AI Stories, API integration and Docker deployment; December 2025–November 2026 |
 | TG Dating Landing | [Русский](datingtg-landing/README.md) · [English](datingtg-landing/README.en.md) | Custom WordPress theme, responsive landing page, Gutenberg banner, blog, public Stories API integration with pagination and caching, roadmap, Telegram deep links and analytics; January–September 2026 |
+| Enplug — overview | [Русский](enplug/README.md) · [English](enplug/README.en.md) | Digital signage applications and admin interfaces for property listings, business directories, barcodes and news; Enplug SDK and external API integrations |
+| Enplug Real Estate | [Русский](enplug/realestate/README.md) · [English](enplug/realestate/README.en.md) | React/MobX dashboard and player, Domain and REA integrations, XML processing, screen publishing, layout previews and Node.js OAuth proxy |
+| Enplug Business Directory | [Русский](enplug/business-directory/README.md) · [English](enplug/business-directory/README.en.md) | React/Redux admin and interactive display interfaces, projects, categories, businesses, advertising, uploads and Enplug publishing |
+| Enplug Barcode | [Русский](enplug/barcode/README.md) · [English](enplug/barcode/README.en.md) | Next.js/TypeScript scanner and admin catalog, camera barcode recognition, API-based image matching, file uploads, one-time-code sign-in and Enplug publishing |
+| Enplug Keyvision Newsfeed | [Русский](enplug/keyvision-newsfeed/README.md) · [English](enplug/keyvision-newsfeed/README.en.md) | Next.js/TypeScript source connection, publication management, Keyvision API integration, cyclic news playback and portrait/landscape layouts |
 
 The TeploZver case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8116484](https://www.fl.ru/user/monnarxx/portfolio/8116484/).
 
@@ -28,6 +33,8 @@ The Dating — Telegram Mini App case study was supplied by Igor in Russian and 
 
 The TG Dating Landing case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8024196](https://www.fl.ru/user/monnarxx/portfolio/8024196/).
 
+The Enplug collection, consisting of an overview and four detailed case studies, was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 7990056](https://www.fl.ru/user/monnarxx/portfolio/7990056/). Participation dates are not specified in the supplied materials.
+
 ## Imported portfolio drafts
 
 Status: **unverified drafts**. Imported from public portfolio listings on 2026-11-17. These entries are not approved for publication. Titles and descriptions below reflect source-page claims, not independently verified facts.
@@ -37,7 +44,6 @@ Status: **unverified drafts**. Imported from public portfolio listings on 2026-1
 | Draft | Listing | Accessible information |
 |---|---|---|
 | [Agapi Boating](agapi-boating/README.md) | [FL.ru work 7990053](https://www.fl.ru/user/monnarxx/portfolio/7990053/) | Description, contribution and tools |
-| [Enplug](enplug/README.md) | [FL.ru work 7990056](https://www.fl.ru/user/monnarxx/portfolio/7990056/) | Description, contribution and tools |
 | [Papaton](papaton/README.md) | [FL.ru work 7990058](https://www.fl.ru/user/monnarxx/portfolio/7990058/) | Description, contribution and tools |
 | [Sweetas](sweetas/README.md) | [FL.ru work 7990060](https://www.fl.ru/user/monnarxx/portfolio/7990060/) | Description and tools |
 

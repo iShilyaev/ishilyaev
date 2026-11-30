@@ -48,7 +48,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 ## Краткие описания других проектов
 
-Кейсы ByggExp, Dating — Telegram Mini App и TG Dating Landing обновлены по предоставленным материалам. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
+Кейсы ByggExp, Dating — Telegram Mini App, TG Dating Landing и Enplug обновлены по предоставленным материалам. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
 
 <a id="byggexp"></a>
 
@@ -70,7 +70,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 | Проект | Что за продукт | Участие | Стек | Описание |
 | --- | --- | --- | --- | --- |
-| Enplug | Приложение для показа недвижимости на экранах в зданиях, отелях и коммерческих объектах | Разработка приложения для демонстрации объектов недвижимости | React, MobX, Webpack, Bootstrap | [Подробнее](projects/enplug/README.md) |
+| Enplug | Набор приложений для цифровых экранов: недвижимость, каталог компаний, штрихкоды и новости Keyvision | Административные интерфейсы и экранные приложения, публикация через Enplug SDK, внешние API, Domain/REA, XML и Node.js-прокси для REA | React, JavaScript, TypeScript, Next.js, MobX, Redux, Mantine, Enplug SDK, Node.js, Express | [Общий кейс и четыре направления](projects/enplug/README.md) |
 | Sweetas | Новозеландское приложение для займов | Конкретные задачи в исходной карточке не раскрыты | Next.js, TypeScript, React Hooks | [Подробнее](projects/sweetas/README.md) |
 | Dating — Telegram Mini App | Приложение для знакомств внутри Telegram с анкетами и AI-историями | Основной frontend-разработчик, декабрь 2025 — ноябрь 2026: архитектура, Telegram-вход, онбординг и верификация, лента и фильтры, профили, уведомления, жалобы, клиентский модуль AI Stories и Docker-деплой с production/staging | Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4, Telegram Mini App SDK, Axios, React Context, Docker, VPS | [Подробнее](projects/dating-mini-app/README.md) |
 
