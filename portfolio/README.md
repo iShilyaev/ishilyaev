@@ -12,7 +12,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 - [Бренд и сайт с нуля — Теплозверь](#teplozver).
 - [Сайт, ребрендинг и миграция — Евростройснаб / ПКФ АСПЕКТ-СТРОЙ](#eurostroy-snab).
-- [SaaS: веб-панель, backend, мобильное приложение и сайт — ByggExp](#byggexp).
+- [SaaS: веб-панель, мобильное приложение и сайт — ByggExp](#byggexp).
 - [Веб-приложения — Enplug, Sweetas, Dating Mini App](#web-apps).
 - [WordPress и интернет-магазины — Agapi Boating, Papaton, Datingtg](#wordpress).
 
@@ -48,7 +48,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 ## Краткие описания других проектов
 
-Эти описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков. Границы личного участия и стек требуют уточнения; ниже приведены сведения из существующих карточек. Подробности и ссылки на источники — внутри каждого проекта.
+Кейсы административной панели, мобильного приложения и публичного сайта ByggExp обновлены по предоставленным материалам. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
 
 <a id="byggexp"></a>
 
@@ -58,11 +58,11 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 Три части одного продукта показывают разные направления работы:
 
-| Часть продукта | Участие по карточке портфолио | Стек | Описание |
+| Часть продукта | Участие | Стек | Описание |
 | --- | --- | --- | --- |
-| Веб-панель и backend | Миграция с Vite на Next.js, общие UI-компоненты, авторизация, смены, проекты, задачи, счета и деплой; на backend — онбординг, приглашения, файлы, уведомления, чаты и API | Next.js, React, Ant Design, Zustand; NestJS, TypeScript, MongoDB, JWT, Stripe | [Подробнее](projects/byggexp-admin-dashboard/README.md) |
-| Мобильное приложение | Основные экраны, GPS check-in/out, карта проекта, камера, просмотр файлов, уведомления и экспорт смен | React Native, Expo, React Navigation, i18next, Axios, Sentry | [Подробнее](projects/byggexp-app/README.md) |
-| Публичный сайт | Вход и регистрация, блог, админка статей, SEO и деплой на VPS | Next.js, React, TypeScript, Sass, jsPDF, Quill | [Подробнее](projects/byggexp-website/README.md) |
+| Веб-панель | Frontend-разработка в команде, апрель–июль 2026: миграция с Vite на Next.js, архитектура features/shared, UI kit, проекты, задачи, смены, инвойсы, предложения, ролевые маршруты и деплой на VPS | JavaScript, React, Next.js App Router, Ant Design, Zustand, Axios, SCSS, react-calendar-timeline, GitHub Actions, PM2, nginx | [Подробнее](projects/byggexp-admin-dashboard/README.md) |
+| Мобильное приложение | Разработка в команде, апрель–июль 2026: проекты, сотрудники, задачи, GPS check-in/out и синхронизация смен, история времени и интерфейс экспорта PDF/Excel, камера, документы, напоминания, чаты, темы и баг-репорты | JavaScript, React Native, Expo, React Navigation, Axios, Expo Location, Expo Notifications, React Native WebView | [Подробнее](projects/byggexp-app/README.md) |
+| Публичный сайт | Frontend-разработка в команде, май–июль 2026: вход и регистрация компании, перенос лендинга в Next.js, блог на трёх языках, редактор статей и SEO-настройки, деплой на VPS с проверкой доступности и автоматическим откатом | Next.js Pages Router, React, JavaScript, TypeScript, Sass, Fetch API, Quill, JSON-LD, GitHub Actions, PM2 | [Подробнее](projects/byggexp-website/README.md) |
 
 <a id="web-apps"></a>
 

@@ -12,7 +12,7 @@ Below is an overview of the projects, my contributions, and the technologies inv
 
 - [Brand and website from scratch — TeploZver](#teplozver).
 - [Website, rebranding, and migration — Eurostroysnab / PKF ASPECT-STROY](#eurostroy-snab).
-- [SaaS: admin dashboard, backend, mobile app, and website — ByggExp](#byggexp).
+- [SaaS: admin dashboard, mobile app, and website — ByggExp](#byggexp).
 - [Web applications — Enplug, Sweetas, Dating Mini App](#web-apps).
 - [WordPress and e-commerce — Agapi Boating, Papaton, Datingtg](#wordpress).
 
@@ -48,7 +48,7 @@ Below is an overview of the projects, my contributions, and the technologies inv
 
 ## Other project summaries
 
-These descriptions were compiled from my FL.ru portfolio listings and remain drafts. The scope of my personal contributions and the technologies used still need clarification; the summaries below reflect the existing listings. Each project description includes details and source links.
+The ByggExp admin dashboard, mobile app, and public website case studies have been updated from the supplied materials. The remaining descriptions were compiled from my FL.ru portfolio listings and remain drafts; personal contributions and technologies still need clarification. Each project description includes details and source links.
 
 <a id="byggexp"></a>
 
@@ -58,11 +58,11 @@ These descriptions were compiled from my FL.ru portfolio listings and remain dra
 
 Three parts of the same product cover different areas of development:
 
-| Product area | Contribution reported in the portfolio listing | Stack | Description |
+| Product area | Contribution | Stack | Description |
 | --- | --- | --- | --- |
-| Admin dashboard and backend | Migration from Vite to Next.js, shared UI components, authentication, shifts, projects, tasks, invoices, and deployment; backend work includes onboarding, invitations, files, notifications, chats, and APIs | Next.js, React, Ant Design, Zustand; NestJS, TypeScript, MongoDB, JWT, Stripe | [Read more](projects/byggexp-admin-dashboard/README.en.md) |
-| Mobile app | Core screens, GPS check-in/out, project map, camera, file previews, notifications, and shift exports | React Native, Expo, React Navigation, i18next, Axios, Sentry | [Read more](projects/byggexp-app/README.en.md) |
-| Public website | Login and registration, blog, article management, SEO, and VPS deployment | Next.js, React, TypeScript, Sass, jsPDF, Quill | [Read more](projects/byggexp-website/README.en.md) |
+| Admin dashboard | Team frontend development, April–July 2026: Vite-to-Next.js migration, features/shared architecture, UI kit, projects, tasks, shifts, invoices, quotes, role-based routes, and VPS deployment | JavaScript, React, Next.js App Router, Ant Design, Zustand, Axios, SCSS, react-calendar-timeline, GitHub Actions, PM2, nginx | [Read more](projects/byggexp-admin-dashboard/README.en.md) |
+| Mobile app | Team development, April–July 2026: projects, employees, tasks, GPS check-in/out and shift synchronization, time history and PDF/Excel export interfaces, camera, documents, reminders, chats, themes, and bug reports | JavaScript, React Native, Expo, React Navigation, Axios, Expo Location, Expo Notifications, React Native WebView | [Read more](projects/byggexp-app/README.en.md) |
+| Public website | Team frontend development, May–July 2026: login and company registration, Next.js landing page integration, a blog in three languages, article and SEO administration, and VPS deployment with availability checks and automatic rollback | Next.js Pages Router, React, JavaScript, TypeScript, Sass, Fetch API, Quill, JSON-LD, GitHub Actions, PM2 | [Read more](projects/byggexp-website/README.en.md) |
 
 <a id="web-apps"></a>
 

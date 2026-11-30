@@ -10,10 +10,17 @@
 |---|---|---|
 | Теплозверь / TeploZver | [Русский](teplozver/README.md) · [English](teplozver/README.en.md) | Brand development, UX/UI, custom WordPress theme, Gutenberg blocks, content and questionnaire plugins, analytics and technical SEO |
 | Евростройснаб / ПКФ АСПЕКТ-СТРОЙ | [Русский](eurostroy-snab/README.md) · [English](eurostroy-snab/README.en.md) | Visual concept and logo, UX/UI, custom WordPress theme, editable catalog, estimate form, DaData, email and Telegram integrations, rebranding and domain migration |
+| ByggExp Admin Dashboard | [Русский](byggexp-admin-dashboard/README.md) · [English](byggexp-admin-dashboard/README.en.md) | Team frontend development, Vite-to-Next.js migration, dashboard architecture, UI kit, business workflows, API integration and VPS deployment; April–July 2026 |
+| ByggExp Mobile App | [Русский](byggexp-app/README.md) · [English](byggexp-app/README.en.md) | Team mobile development with React Native and Expo, GPS check-in/out, shift synchronization, report-export interfaces, tasks, files, reminders and themes; April–July 2026 |
+| ByggExp Public Website | [Русский](byggexp-website/README.md) · [English](byggexp-website/README.en.md) | Team frontend development, Next.js landing page integration, login and company registration, multilingual blog, article and SEO administration, automated VPS deployment with health checks and rollback; May–July 2026 |
 
 The TeploZver case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8116484](https://www.fl.ru/user/monnarxx/portfolio/8116484/).
 
 The Eurostroysnab / PKF ASPECT-STROY case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8018765](https://www.fl.ru/user/monnarxx/portfolio/8018765/).
+
+The ByggExp Admin Dashboard and Mobile App case studies were supplied by Igor in Russian and English on 2026-11-30 and replace the earlier FL.ru drafts. Original listings: [Admin Dashboard, FL.ru work 8080766](https://www.fl.ru/user/monnarxx/portfolio/8080766/) and [Mobile App, FL.ru work 8080768](https://www.fl.ru/user/monnarxx/portfolio/8080768/).
+
+The ByggExp Public Website case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8080763](https://www.fl.ru/user/monnarxx/portfolio/8080763/).
 
 ## Imported portfolio drafts
 
@@ -27,10 +34,7 @@ Status: **unverified drafts**. Imported from public portfolio listings on 2026-1
 | [Enplug](enplug/README.md) | [FL.ru work 7990056](https://www.fl.ru/user/monnarxx/portfolio/7990056/) | Description, contribution and tools |
 | [Papaton](papaton/README.md) | [FL.ru work 7990058](https://www.fl.ru/user/monnarxx/portfolio/7990058/) | Description, contribution and tools |
 | [Sweetas](sweetas/README.md) | [FL.ru work 7990060](https://www.fl.ru/user/monnarxx/portfolio/7990060/) | Description and tools |
-| [ByggExp website](byggexp-website/README.md) | [FL.ru work 8080763](https://www.fl.ru/user/monnarxx/portfolio/8080763/) | Description, contribution and stack |
-| [ByggExp Admin Dashboard and backend](byggexp-admin-dashboard/README.md) | [FL.ru work 8080766](https://www.fl.ru/user/monnarxx/portfolio/8080766/) | Description, features, claimed stack and contribution |
 | [Dating mini app](dating-mini-app/README.md) | [FL.ru work 8044606](https://www.fl.ru/user/monnarxx/portfolio/8044606/) | Description and stack |
-| [ByggExp App](byggexp-app/README.md) | [FL.ru work 8080768](https://www.fl.ru/user/monnarxx/portfolio/8080768/) | Description and stack |
 | [Datingtg landing page](datingtg-landing/README.md) | [FL.ru work 8024196](https://www.fl.ru/user/monnarxx/portfolio/8024196/) | Description and tools |
 
 ### Upwork
@@ -40,7 +44,7 @@ Profile: [Upwork freelancer profile](https://www.upwork.com/freelancers/~017c63b
 ### Duplicate review
 
 - No cross-platform duplicates could be confirmed because Upwork project details were inaccessible.
-- The three ByggExp listings describe the website, admin dashboard/backend and mobile app of the same SaaS product.
+- The three ByggExp listings describe the website, admin dashboard and mobile app of the same SaaS product.
 - No other duplicate is evident from the accessible titles.
 
 ### Required confirmation before finalizing imported drafts
