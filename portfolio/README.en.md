@@ -48,7 +48,7 @@ Below is an overview of the projects, my contributions, and the technologies inv
 
 ## Other project summaries
 
-The ByggExp, Dating — Telegram Mini App, TG Dating Landing, and Enplug case studies have been updated from the supplied materials. The remaining descriptions were compiled from my FL.ru portfolio listings and remain drafts; personal contributions and technologies still need clarification. Each project description includes details and source links.
+The ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, and Sweetas case studies have been updated from the supplied materials. The remaining descriptions were compiled from my FL.ru portfolio listings and remain drafts; personal contributions and technologies still need clarification. Each project description includes details and source links.
 
 <a id="byggexp"></a>
 
@@ -71,7 +71,7 @@ Three parts of the same product cover different areas of development:
 | Project | Product | Contribution | Stack | Description |
 | --- | --- | --- | --- | --- |
 | Enplug | Digital signage applications for property listings, business directories, barcodes, and Keyvision news | Admin and display interfaces, Enplug SDK publishing, external APIs, Domain/REA integrations, XML processing, and a Node.js proxy for REA | React, JavaScript, TypeScript, Next.js, MobX, Redux, Mantine, Enplug SDK, Node.js, Express | [Overview and four detailed cases](projects/enplug/README.en.md) |
-| Sweetas | A lending application for New Zealand | Specific responsibilities are not described in the source listing | Next.js, TypeScript, React Hooks | [Read more](projects/sweetas/README.en.md) |
+| Sweetas / Sweet As Money | An embeddable repayment calculator and online loan application for New Zealand | Calculator and multi-step form frontend, conditional fields, Google Places, application API and server-directed routing, Credit Sense and Lead Market integrations | React 16, JavaScript, MobX, React Router 4, Reactstrap, Bootstrap 4, Sass, Axios, Webpack 4 | [Read more](projects/sweetas/README.en.md) |
 | Dating — Telegram Mini App | A dating application inside Telegram with profiles and AI-generated stories | Primary frontend developer, December 2025–November 2026: architecture, Telegram sign-in, onboarding and verification, feed and filters, profiles, notifications, reports, the AI Stories client module, and Docker deployment with production/staging environments | Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4, Telegram Mini App SDK, Axios, React Context, Docker, VPS | [Read more](projects/dating-mini-app/README.en.md) |
 
 <a id="wordpress"></a>

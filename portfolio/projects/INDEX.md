@@ -20,6 +20,7 @@
 | Enplug Business Directory | [Русский](enplug/business-directory/README.md) · [English](enplug/business-directory/README.en.md) | React/Redux admin and interactive display interfaces, projects, categories, businesses, advertising, uploads and Enplug publishing |
 | Enplug Barcode | [Русский](enplug/barcode/README.md) · [English](enplug/barcode/README.en.md) | Next.js/TypeScript scanner and admin catalog, camera barcode recognition, API-based image matching, file uploads, one-time-code sign-in and Enplug publishing |
 | Enplug Keyvision Newsfeed | [Русский](enplug/keyvision-newsfeed/README.md) · [English](enplug/keyvision-newsfeed/README.en.md) | Next.js/TypeScript source connection, publication management, Keyvision API integration, cyclic news playback and portrait/landscape layouts |
+| Sweetas / Sweet As Money | [Русский](sweetas/README.md) · [English](sweetas/README.en.md) | React/MobX embeddable frontend, repayment calculator, multi-step loan application, conditional fields, Google Places, application API, Credit Sense and Lead Market integrations |
 
 The TeploZver case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8116484](https://www.fl.ru/user/monnarxx/portfolio/8116484/).
 
@@ -35,6 +36,8 @@ The TG Dating Landing case study was supplied by Igor in Russian and English on 
 
 The Enplug collection, consisting of an overview and four detailed case studies, was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 7990056](https://www.fl.ru/user/monnarxx/portfolio/7990056/). Participation dates are not specified in the supplied materials.
 
+The Sweetas / Sweet As Money case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. The supplied materials describe the preserved frontend implementation. Original listing: [FL.ru work 7990060](https://www.fl.ru/user/monnarxx/portfolio/7990060/).
+
 ## Imported portfolio drafts
 
 Status: **unverified drafts**. Imported from public portfolio listings on 2026-11-17. These entries are not approved for publication. Titles and descriptions below reflect source-page claims, not independently verified facts.
@@ -45,7 +48,6 @@ Status: **unverified drafts**. Imported from public portfolio listings on 2026-1
 |---|---|---|
 | [Agapi Boating](agapi-boating/README.md) | [FL.ru work 7990053](https://www.fl.ru/user/monnarxx/portfolio/7990053/) | Description, contribution and tools |
 | [Papaton](papaton/README.md) | [FL.ru work 7990058](https://www.fl.ru/user/monnarxx/portfolio/7990058/) | Description, contribution and tools |
-| [Sweetas](sweetas/README.md) | [FL.ru work 7990060](https://www.fl.ru/user/monnarxx/portfolio/7990060/) | Description and tools |
 
 ### Upwork
 
