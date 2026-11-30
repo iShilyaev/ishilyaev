@@ -13,8 +13,8 @@ Below is an overview of the projects, my contributions, and the technologies inv
 - [Brand and website from scratch — TeploZver](#teplozver).
 - [Website, rebranding, and migration — Eurostroysnab / PKF ASPECT-STROY](#eurostroy-snab).
 - [SaaS: admin dashboard, mobile app, and website — ByggExp](#byggexp).
-- [Web applications — Enplug, Sweetas, Dating Mini App](#web-apps).
-- [WordPress and e-commerce — Agapi Boating, Papaton, Datingtg](#wordpress).
+- [Web applications — Enplug, Sweetas, Dating — Telegram Mini App](#web-apps).
+- [WordPress and e-commerce — Agapi Boating, Papaton, TG Dating Landing](#wordpress).
 
 ## Featured case studies
 
@@ -48,7 +48,7 @@ Below is an overview of the projects, my contributions, and the technologies inv
 
 ## Other project summaries
 
-The ByggExp admin dashboard, mobile app, and public website case studies have been updated from the supplied materials. The remaining descriptions were compiled from my FL.ru portfolio listings and remain drafts; personal contributions and technologies still need clarification. Each project description includes details and source links.
+The ByggExp, Dating — Telegram Mini App, and TG Dating Landing case studies have been updated from the supplied materials. The remaining descriptions were compiled from my FL.ru portfolio listings and remain drafts; personal contributions and technologies still need clarification. Each project description includes details and source links.
 
 <a id="byggexp"></a>
 
@@ -68,21 +68,21 @@ Three parts of the same product cover different areas of development:
 
 ### Web applications
 
-| Project | Product | Contribution reported in the portfolio listing | Stack | Description |
+| Project | Product | Contribution | Stack | Description |
 | --- | --- | --- | --- | --- |
 | Enplug | An app displaying property listings on screens in buildings, hotels, and commercial properties | Development of the property display application | React, MobX, Webpack, Bootstrap | [Read more](projects/enplug/README.en.md) |
 | Sweetas | A lending application for New Zealand | Specific responsibilities are not described in the source listing | Next.js, TypeScript, React Hooks | [Read more](projects/sweetas/README.en.md) |
-| Dating Mini App | A Telegram Mini App for dating | Specific responsibilities are not described in the source listing | React, Next.js, Tailwind CSS, REST API, Telegram | [Read more](projects/dating-mini-app/README.en.md) |
+| Dating — Telegram Mini App | A dating application inside Telegram with profiles and AI-generated stories | Primary frontend developer, December 2025–November 2026: architecture, Telegram sign-in, onboarding and verification, feed and filters, profiles, notifications, reports, the AI Stories client module, and Docker deployment with production/staging environments | Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4, Telegram Mini App SDK, Axios, React Context, Docker, VPS | [Read more](projects/dating-mini-app/README.en.md) |
 
 <a id="wordpress"></a>
 
 ### WordPress and e-commerce
 
-| Project | Product | Contribution reported in the portfolio listing | Stack | Description |
+| Project | Product | Contribution | Stack | Description |
 | --- | --- | --- | --- | --- |
 | Agapi Boating | A website for a premium yacht owners’ club | Work on the template, taxonomies, custom fields, and forms | WordPress, JavaScript, HTML, CSS | [Read more](projects/agapi-boating/README.en.md) |
 | Papaton | An online store | Development of a WordPress and WooCommerce store | PHP, WordPress, WooCommerce, jQuery | [Read more](projects/papaton/README.en.md) |
-| Datingtg | A dating app landing page | Specific responsibilities are not described in the source listing | WordPress, PHP, HTML, CSS | [Read more](projects/datingtg-landing/README.en.md) |
+| TG Dating Landing | The @Dating marketing website with a blog and public Stories | WordPress / Frontend developer, January–September 2026: custom theme, responsive landing page, Gutenberg banner, blog, roadmap, Stories API with pagination and caching, Telegram entry links and analytics events | WordPress, PHP, JavaScript, SCSS, Bootstrap 5, Gutenberg, WordPress REST/HTTP API, Transients, Yoast SEO, gtag, Gulp, Docker Compose | [Read more](projects/datingtg-landing/README.en.md) |
 
 ---
 

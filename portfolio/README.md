@@ -13,8 +13,8 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 - [Бренд и сайт с нуля — Теплозверь](#teplozver).
 - [Сайт, ребрендинг и миграция — Евростройснаб / ПКФ АСПЕКТ-СТРОЙ](#eurostroy-snab).
 - [SaaS: веб-панель, мобильное приложение и сайт — ByggExp](#byggexp).
-- [Веб-приложения — Enplug, Sweetas, Dating Mini App](#web-apps).
-- [WordPress и интернет-магазины — Agapi Boating, Papaton, Datingtg](#wordpress).
+- [Веб-приложения — Enplug, Sweetas, Dating — Telegram Mini App](#web-apps).
+- [WordPress и интернет-магазины — Agapi Boating, Papaton, TG Dating Landing](#wordpress).
 
 ## Подробные кейсы
 
@@ -48,7 +48,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 ## Краткие описания других проектов
 
-Кейсы административной панели, мобильного приложения и публичного сайта ByggExp обновлены по предоставленным материалам. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
+Кейсы ByggExp, Dating — Telegram Mini App и TG Dating Landing обновлены по предоставленным материалам. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
 
 <a id="byggexp"></a>
 
@@ -68,21 +68,21 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 ### Веб-приложения
 
-| Проект | Что за продукт | Участие по карточке портфолио | Стек | Описание |
+| Проект | Что за продукт | Участие | Стек | Описание |
 | --- | --- | --- | --- | --- |
 | Enplug | Приложение для показа недвижимости на экранах в зданиях, отелях и коммерческих объектах | Разработка приложения для демонстрации объектов недвижимости | React, MobX, Webpack, Bootstrap | [Подробнее](projects/enplug/README.md) |
 | Sweetas | Новозеландское приложение для займов | Конкретные задачи в исходной карточке не раскрыты | Next.js, TypeScript, React Hooks | [Подробнее](projects/sweetas/README.md) |
-| Dating Mini App | Telegram Mini App для знакомств | Конкретные задачи в исходной карточке не раскрыты | React, Next.js, Tailwind CSS, REST API, Telegram | [Подробнее](projects/dating-mini-app/README.md) |
+| Dating — Telegram Mini App | Приложение для знакомств внутри Telegram с анкетами и AI-историями | Основной frontend-разработчик, декабрь 2025 — ноябрь 2026: архитектура, Telegram-вход, онбординг и верификация, лента и фильтры, профили, уведомления, жалобы, клиентский модуль AI Stories и Docker-деплой с production/staging | Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4, Telegram Mini App SDK, Axios, React Context, Docker, VPS | [Подробнее](projects/dating-mini-app/README.md) |
 
 <a id="wordpress"></a>
 
 ### WordPress и интернет-магазины
 
-| Проект | Что за продукт | Участие по карточке портфолио | Стек | Описание |
+| Проект | Что за продукт | Участие | Стек | Описание |
 | --- | --- | --- | --- | --- |
 | Agapi Boating | Сайт клуба владельцев премиальных яхт | Работа с шаблоном, таксономиями, произвольными полями и формами | WordPress, JavaScript, HTML, CSS | [Подробнее](projects/agapi-boating/README.md) |
 | Papaton | Интернет-магазин | Разработка магазина на WordPress и WooCommerce | PHP, WordPress, WooCommerce, jQuery | [Подробнее](projects/papaton/README.md) |
-| Datingtg | Лендинг приложения знакомств | Конкретные задачи в исходной карточке не раскрыты | WordPress, PHP, HTML, CSS | [Подробнее](projects/datingtg-landing/README.md) |
+| TG Dating Landing | Маркетинговый сайт @Dating с блогом и публичными Stories | WordPress / Frontend developer, январь–сентябрь 2026: кастомная тема, адаптивный лендинг, Gutenberg-блок баннера, блог, roadmap, Stories API с пагинацией и кешированием, переходы в Telegram и события аналитики | WordPress, PHP, JavaScript, SCSS, Bootstrap 5, Gutenberg, WordPress REST/HTTP API, Transients, Yoast SEO, gtag, Gulp, Docker Compose | [Подробнее](projects/datingtg-landing/README.md) |
 
 ---
 
