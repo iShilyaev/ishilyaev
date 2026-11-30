@@ -1,5 +1,7 @@
 # Datingtg — лендинг приложения знакомств
 
+[Все кейсы](../../README.md#wordpress)
+
 **Источник:** [карточка FL.ru](https://www.fl.ru/user/monnarxx/portfolio/8024196/).
 
 **Описание:** Лендинг приложения знакомств; в карточке указан сайт [datingtg.org](https://datingtg.org/).

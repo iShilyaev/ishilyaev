@@ -28,6 +28,12 @@
 
 Открыт к долгосрочному сотрудничеству и сложным техническим задачам.
 
+## Проекты и кейсы
+
+[Посмотреть портфолио](portfolio/README.md) — что за продукты я разрабатывал, мой вклад, технологии и ссылки на подробные описания.
+
+Отдельный кейс: [Теплозверь — от бренда и дизайна до сайта на WordPress](portfolio/projects/teplozver/README.md).
+
 ## 📫 Контакты
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishilyaev4@gmail.com)

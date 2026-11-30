@@ -1,5 +1,7 @@
 # Eurostroy Snab — building materials landing page
 
+[Все кейсы](../../README.md#wordpress)
+
 **Status:** Draft; ownership, claims, and publication permission need Igor's confirmation.
 
 ## Source-reported overview

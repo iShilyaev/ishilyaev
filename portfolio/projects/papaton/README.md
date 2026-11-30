@@ -1,5 +1,7 @@
 # Papaton — интернет-магазин
 
+[Все кейсы](../../README.md#wordpress)
+
 **Источник:** [карточка FL.ru](https://www.fl.ru/user/monnarxx/portfolio/7990058/).
 
 **Описание:** Интернет-магазин на WordPress и WooCommerce.

@@ -1,5 +1,7 @@
 # ByggExp — admin dashboard and backend
 
+[Все кейсы](../../README.md#byggexp) · [Мобильное приложение](../byggexp-app/README.md) · [Публичный сайт](../byggexp-website/README.md)
+
 **Status:** Draft; ownership, claims, and publication permission need Igor's confirmation.
 
 ## Source-reported overview
@@ -29,7 +31,7 @@ The FL.ru listing describes an office web panel for a construction SaaS used in 
 
 ## Duplicate and relationship note
 
-The FL.ru profile also lists [ByggExp Website](byggexp-website.md) and [ByggExp App](byggexp-app.md). The source calls this a shared SaaS/API ecosystem, so these entries are likely related components; whether to consolidate them into one case study or keep separate case studies is unconfirmed.
+The FL.ru profile also lists [ByggExp Website](../byggexp-website/README.md) and [ByggExp App](../byggexp-app/README.md). The source calls this a shared SaaS/API ecosystem, so these entries are likely related components; whether to consolidate them into one case study or keep separate case studies is unconfirmed.
 
 ## Confirm with Igor
 

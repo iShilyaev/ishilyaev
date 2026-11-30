@@ -1,5 +1,7 @@
 # ByggExp — мобильное приложение
 
+[Все кейсы](../../README.md#byggexp) · [Веб-панель и backend](../byggexp-admin-dashboard/README.md) · [Публичный сайт](../byggexp-website/README.md)
+
 **Источник:** [карточка FL.ru](https://www.fl.ru/user/monnarxx/portfolio/8080768/).
 
 **Описание:** Приложение для прорабов и рабочих: смены, задачи, документы, чаты и фотографии с объекта. Часть SaaS ByggExp.

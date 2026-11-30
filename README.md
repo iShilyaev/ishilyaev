@@ -28,6 +28,12 @@ Different projects. Same principle: make the product faster, cleaner, easier to 
 
 Open to long-term collaborations and complex technical challenges.
 
+## Projects and case studies
+
+[Browse my portfolio (in Russian)](portfolio/README.md) for a project overview, my contributions, technologies, and links to detailed descriptions.
+
+Featured case study: [TeploZver — from brand and design to a custom WordPress website](portfolio/projects/teplozver/README.en.md).
+
 ## 📫 Contact
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishilyaev4@gmail.com)
