@@ -1,5 +1,7 @@
 # Игорь Шиляев — проекты и кейсы
 
+**Русский** · [English version](README.en.md)
+
 Full Stack Developer и Tech Lead с опытом разработки более 12 лет. Работаю с React, Next.js, TypeScript, Node.js, PHP и WordPress: от сайтов и интернет-магазинов до SaaS, административных панелей и мобильных приложений.
 
 Ниже — краткий обзор проектов, моего участия и технологий. По ссылке «Подробнее» можно открыть отдельное описание проекта.
@@ -9,11 +11,12 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 ## Навигация по опыту
 
 - [Бренд и сайт с нуля — Теплозверь](#teplozver).
+- [Сайт, ребрендинг и миграция — Евростройснаб / ПКФ АСПЕКТ-СТРОЙ](#eurostroy-snab).
 - [SaaS: веб-панель, backend, мобильное приложение и сайт — ByggExp](#byggexp).
 - [Веб-приложения — Enplug, Sweetas, Dating Mini App](#web-apps).
-- [WordPress и интернет-магазины — Agapi Boating, Papaton, Eurostroy Snab, Datingtg](#wordpress).
+- [WordPress и интернет-магазины — Agapi Boating, Papaton, Datingtg](#wordpress).
 
-## Подробный кейс
+## Подробные кейсы
 
 <a id="teplozver"></a>
 
@@ -28,6 +31,20 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 **Стек:** WordPress, PHP, JavaScript, Gutenberg, ACF, REST API, Docker Compose, MySQL.
 
 [Подробнее](projects/teplozver/README.md) · [English case study](projects/teplozver/README.en.md) · [Сайт проекта](https://teplozver.ru/)
+
+<a id="eurostroy-snab"></a>
+
+### Евростройснаб / ПКФ АСПЕКТ-СТРОЙ — от концепции до сайта и смены бренда
+
+**Продукт:** сайт B2B-поставщика строительных материалов с управляемым каталогом и формой расчёта стоимости.
+
+**Что я сделал:** разработал визуальную концепцию, логотип и цветовую схему, спроектировал интерфейс и создал собственную тему WordPress. Реализовал каталог, форму расчёта с несколькими товарами, подсказками DaData и загрузкой реквизитов, отправку заявок по email и в Telegram. Позже обновил оформление и сведения о компании под ПКФ «АСПЕКТ-СТРОЙ» и перенёс сайт с e-stroisnab.ru на pkf-aspect.ru.
+
+**Результат:** компания получила сайт с управляемым ассортиментом; заявки передают менеджеру выбранные товары, количество, расчётную сумму и реквизиты клиента. Проект адаптирован к новому бренду и домену.
+
+**Стек:** WordPress, PHP, JavaScript, ACF, WordPress AJAX API, DaData, Telegram Bot API, Docker Compose, MySQL.
+
+[Подробнее](projects/eurostroy-snab/README.md) · [English case study](projects/eurostroy-snab/README.en.md) · [Сайт проекта](http://pkf-aspect.ru/)
 
 ## Краткие описания других проектов
 
@@ -65,7 +82,6 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 | --- | --- | --- | --- | --- |
 | Agapi Boating | Сайт клуба владельцев премиальных яхт | Работа с шаблоном, таксономиями, произвольными полями и формами | WordPress, JavaScript, HTML, CSS | [Подробнее](projects/agapi-boating/README.md) |
 | Papaton | Интернет-магазин | Разработка магазина на WordPress и WooCommerce | PHP, WordPress, WooCommerce, jQuery | [Подробнее](projects/papaton/README.md) |
-| Eurostroy Snab | Лендинг строительных материалов с калькулятором и заявками на email и в Telegram | В карточке заявлен полный цикл от дизайна до реализации; личный вклад по этапам требует уточнения | WordPress, PHP, JavaScript, HTML, CSS | [Подробнее](projects/eurostroy-snab/README.md) |
 | Datingtg | Лендинг приложения знакомств | Конкретные задачи в исходной карточке не раскрыты | WordPress, PHP, HTML, CSS | [Подробнее](projects/datingtg-landing/README.md) |
 
 ---

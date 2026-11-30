@@ -1,6 +1,6 @@
 # Dating mini app
 
-[Все кейсы](../../README.md#web-apps)
+[English version](README.en.md) · [Все кейсы](../../README.md#web-apps)
 
 **Источник:** [карточка FL.ru](https://www.fl.ru/user/monnarxx/portfolio/8044606/).
 

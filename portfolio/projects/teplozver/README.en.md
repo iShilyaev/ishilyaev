@@ -1,6 +1,6 @@
 # TeploZver from brand concept to a custom WordPress website
 
-[Русская версия](README.md) · [All case studies](../../README.md)
+[Русская версия](README.md) · [All case studies](../../README.en.md)
 
 **Website:** [teplozver.ru](https://teplozver.ru/)\
 **Industry:** residential heating system design and installation in the Moscow region.\

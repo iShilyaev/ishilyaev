@@ -1,6 +1,6 @@
 # Agapi Boating — клуб владельцев премиальных яхт
 
-[Все кейсы](../../README.md#wordpress)
+[English version](README.en.md) · [Все кейсы](../../README.md#wordpress)
 
 **Источник:** [карточка FL.ru](https://www.fl.ru/user/monnarxx/portfolio/7990053/).
 

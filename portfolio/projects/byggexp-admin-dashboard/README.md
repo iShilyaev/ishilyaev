@@ -1,6 +1,6 @@
 # ByggExp — admin dashboard and backend
 
-[Все кейсы](../../README.md#byggexp) · [Мобильное приложение](../byggexp-app/README.md) · [Публичный сайт](../byggexp-website/README.md)
+[English version](README.en.md) · [Все кейсы](../../README.md#byggexp) · [Мобильное приложение](../byggexp-app/README.md) · [Публичный сайт](../byggexp-website/README.md)
 
 **Status:** Draft; ownership, claims, and publication permission need Igor's confirmation.
 

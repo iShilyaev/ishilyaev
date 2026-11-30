@@ -2,13 +2,18 @@
 
 [Обзор проектов и кейсов](../README.md) — краткие описания продуктов, участия и технологий. Ниже — рабочий индекс источников и статусов материалов.
 
+[Portfolio in English](../README.en.md).
+
 ## Case studies provided by Igor
 
 | Project | Languages | Scope |
 |---|---|---|
 | Теплозверь / TeploZver | [Русский](teplozver/README.md) · [English](teplozver/README.en.md) | Brand development, UX/UI, custom WordPress theme, Gutenberg blocks, content and questionnaire plugins, analytics and technical SEO |
+| Евростройснаб / ПКФ АСПЕКТ-СТРОЙ | [Русский](eurostroy-snab/README.md) · [English](eurostroy-snab/README.en.md) | Visual concept and logo, UX/UI, custom WordPress theme, editable catalog, estimate form, DaData, email and Telegram integrations, rebranding and domain migration |
 
 The TeploZver case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8116484](https://www.fl.ru/user/monnarxx/portfolio/8116484/).
+
+The Eurostroysnab / PKF ASPECT-STROY case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8018765](https://www.fl.ru/user/monnarxx/portfolio/8018765/).
 
 ## Imported portfolio drafts
 
@@ -18,7 +23,6 @@ Status: **unverified drafts**. Imported from public portfolio listings on 2026-1
 
 | Draft | Listing | Accessible information |
 |---|---|---|
-| [Eurostroy Snab landing page](eurostroy-snab/README.md) | [FL.ru work 8018765](https://www.fl.ru/user/monnarxx/portfolio/8018765/) | Description, features, claimed stack and full-cycle contribution |
 | [Agapi Boating](agapi-boating/README.md) | [FL.ru work 7990053](https://www.fl.ru/user/monnarxx/portfolio/7990053/) | Description, contribution and tools |
 | [Enplug](enplug/README.md) | [FL.ru work 7990056](https://www.fl.ru/user/monnarxx/portfolio/7990056/) | Description, contribution and tools |
 | [Papaton](papaton/README.md) | [FL.ru work 7990058](https://www.fl.ru/user/monnarxx/portfolio/7990058/) | Description, contribution and tools |

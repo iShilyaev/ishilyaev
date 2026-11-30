@@ -30,7 +30,7 @@ Open to long-term collaborations and complex technical challenges.
 
 ## Projects and case studies
 
-[Browse my portfolio (in Russian)](portfolio/README.md) for a project overview, my contributions, technologies, and links to detailed descriptions.
+[Browse my portfolio](portfolio/README.en.md) for a project overview, my contributions, technologies, and links to detailed descriptions.
 
 Featured case study: [TeploZver — from brand and design to a custom WordPress website](portfolio/projects/teplozver/README.en.md).
 

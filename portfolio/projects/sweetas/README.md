@@ -1,6 +1,6 @@
 # Sweetas — приложение для займов
 
-[Все кейсы](../../README.md#web-apps)
+[English version](README.en.md) · [Все кейсы](../../README.md#web-apps)
 
 **Источник:** [карточка FL.ru](https://www.fl.ru/user/monnarxx/portfolio/7990060/).
 

@@ -1,6 +1,6 @@
 # ByggExp — мобильное приложение
 
-[Все кейсы](../../README.md#byggexp) · [Веб-панель и backend](../byggexp-admin-dashboard/README.md) · [Публичный сайт](../byggexp-website/README.md)
+[English version](README.en.md) · [Все кейсы](../../README.md#byggexp) · [Веб-панель и backend](../byggexp-admin-dashboard/README.md) · [Публичный сайт](../byggexp-website/README.md)
 
 **Источник:** [карточка FL.ru](https://www.fl.ru/user/monnarxx/portfolio/8080768/).
 
