@@ -21,6 +21,9 @@
 | Enplug Barcode | [Русский](enplug/barcode/README.md) · [English](enplug/barcode/README.en.md) | Next.js/TypeScript scanner and admin catalog, camera barcode recognition, API-based image matching, file uploads, one-time-code sign-in and Enplug publishing |
 | Enplug Keyvision Newsfeed | [Русский](enplug/keyvision-newsfeed/README.md) · [English](enplug/keyvision-newsfeed/README.en.md) | Next.js/TypeScript source connection, publication management, Keyvision API integration, cyclic news playback and portrait/landscape layouts |
 | Sweetas / Sweet As Money | [Русский](sweetas/README.md) · [English](sweetas/README.en.md) | React/MobX embeddable frontend, repayment calculator, multi-step loan application, conditional fields, Google Places, application API, Credit Sense and Lead Market integrations |
+| Livewoman — VK Mini App | [Русский](livewoman-mini-app/README.md) · [English](livewoman-mini-app/README.en.md) | Frontend and backend development, branching questionnaire, responsive UI, contact form and phone mask, Next.js submission endpoint, Resend email, VK Bridge and community notifications, Docker build |
+| Lucy Moment — Telegram Mini App | [Русский](lucy-moment/README.md) · [English](lucy-moment/README.en.md) | Fullstack MVP, Telegram authentication, AI wish refinement, time-zone-aware scheduling, bot notifications, ritual, PostgreSQL, prompt administration and AI logs; subscription/payment server modules prepared, Premium and follow-up not enabled |
+| Слон и Муха / Slon i Mukha | [Русский](slon-muha/README.md) · [English](slon-muha/README.en.md) | Tilda-to-WordPress migration, custom responsive theme, portfolio and case studies, blog, services and specialist profiles, Gutenberg/ACF content management, inquiry forms and structured data with Yoast SEO support |
 
 The TeploZver case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8116484](https://www.fl.ru/user/monnarxx/portfolio/8116484/).
 
@@ -37,6 +40,12 @@ The TG Dating Landing case study was supplied by Igor in Russian and English on 
 The Enplug collection, consisting of an overview and four detailed case studies, was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 7990056](https://www.fl.ru/user/monnarxx/portfolio/7990056/). Participation dates are not specified in the supplied materials.
 
 The Sweetas / Sweet As Money case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. The supplied materials describe the preserved frontend implementation. Original listing: [FL.ru work 7990060](https://www.fl.ru/user/monnarxx/portfolio/7990060/).
+
+The Livewoman — VK Mini App case study was supplied by Igor in Russian and English on 2026-11-30. It describes frontend and backend development for a retreat program's introductory questionnaire and inquiry collection.
+
+The Lucy Moment — Telegram Mini App case study was supplied by Igor in Russian and English on 2026-11-30. It describes a fullstack MVP with the core free flow; Premium, payments and follow-up have server modules, while the complete user journeys remain disabled pending integration verification.
+
+The Slon i Mukha case study was supplied by Igor in Russian and English on 2026-11-30. It describes migrating a marketing agency website from Tilda to WordPress, preserving its visual identity and expanding its content structure and CMS functionality.
 
 ## Imported portfolio drafts
 

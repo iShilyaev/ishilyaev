@@ -13,8 +13,8 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 - [Бренд и сайт с нуля — Теплозверь](#teplozver).
 - [Сайт, ребрендинг и миграция — Евростройснаб / ПКФ АСПЕКТ-СТРОЙ](#eurostroy-snab).
 - [SaaS: веб-панель, мобильное приложение и сайт — ByggExp](#byggexp).
-- [Веб-приложения — Enplug, Sweetas, Dating — Telegram Mini App](#web-apps).
-- [WordPress и интернет-магазины — Agapi Boating, Papaton, TG Dating Landing](#wordpress).
+- [Веб-приложения — Enplug, Sweetas, Dating — Telegram Mini App, Livewoman — VK Mini App, Lucy Moment](#web-apps).
+- [WordPress и интернет-магазины — Agapi Boating, Papaton, TG Dating Landing, Слон и Муха](#wordpress).
 
 ## Подробные кейсы
 
@@ -48,7 +48,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 ## Краткие описания других проектов
 
-Кейсы ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug и Sweetas обновлены по предоставленным материалам. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
+Кейсы ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, Sweetas, Livewoman, Lucy Moment и «Слон и Муха» основаны на предоставленных материалах. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
 
 <a id="byggexp"></a>
 
@@ -73,6 +73,8 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 | Enplug | Набор приложений для цифровых экранов: недвижимость, каталог компаний, штрихкоды и новости Keyvision | Административные интерфейсы и экранные приложения, публикация через Enplug SDK, внешние API, Domain/REA, XML и Node.js-прокси для REA | React, JavaScript, TypeScript, Next.js, MobX, Redux, Mantine, Enplug SDK, Node.js, Express | [Общий кейс и четыре направления](projects/enplug/README.md) |
 | Sweetas / Sweet As Money | Встраиваемый калькулятор платежей и онлайн-заявка на заём в Новой Зеландии | Frontend калькулятора и пошаговой анкеты, условные поля, Google Places, API заявок и маршрутизация по ответу сервера, интеграции Credit Sense и Lead Market | React 16, JavaScript, MobX, React Router 4, Reactstrap, Bootstrap 4, Sass, Axios, Webpack 4 | [Подробнее](projects/sweetas/README.md) |
 | Dating — Telegram Mini App | Приложение для знакомств внутри Telegram с анкетами и AI-историями | Основной frontend-разработчик, декабрь 2025 — ноябрь 2026: архитектура, Telegram-вход, онбординг и верификация, лента и фильтры, профили, уведомления, жалобы, клиентский модуль AI Stories и Docker-деплой с production/staging | Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4, Telegram Mini App SDK, Axios, React Context, Docker, VPS | [Подробнее](projects/dating-mini-app/README.md) |
+| Livewoman — VK Mini App | Знакомство с женской выездной программой и заявка на личный разговор с организатором | Frontend и backend: квиз с ветвлением, адаптивный интерфейс, контактная форма и маска телефона, обработка заявок, Resend, сообщения сообщества VK, настройка community token и Docker-сборка | Next.js 16 App Router, React 19, TypeScript, SCSS, React reducer, Node.js, VK Bridge, VK API, Resend, Docker | [Подробнее](projects/livewoman-mini-app/README.md) |
+| Lucy Moment — Telegram Mini App | MVP для формулировки желания, подбора времени и короткого ритуала внимания | Fullstack: Telegram-вход, AI-уточнение, расчёт временных окон, бот, ритуал, история, админка промптов и AI-логи, серверные модули подписки и оплаты. MVP использует бесплатный сценарий; Premium и follow-up не включены | Next.js 14 App Router, React 18, TypeScript, Tailwind CSS, Prisma, PostgreSQL, Zod, OpenAI, Telegram Bot API, astronomy-engine, YooKassa, Vitest, Docker | [Подробнее](projects/lucy-moment/README.md) |
 
 <a id="wordpress"></a>
 
@@ -83,6 +85,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 | Agapi Boating | Сайт клуба владельцев премиальных яхт | Работа с шаблоном, таксономиями, произвольными полями и формами | WordPress, JavaScript, HTML, CSS | [Подробнее](projects/agapi-boating/README.md) |
 | Papaton | Интернет-магазин | Разработка магазина на WordPress и WooCommerce | PHP, WordPress, WooCommerce, jQuery | [Подробнее](projects/papaton/README.md) |
 | TG Dating Landing | Маркетинговый сайт @Dating с блогом и публичными Stories | WordPress / Frontend developer, январь–сентябрь 2026: кастомная тема, адаптивный лендинг, Gutenberg-блок баннера, блог, roadmap, Stories API с пагинацией и кешированием, переходы в Telegram и события аналитики | WordPress, PHP, JavaScript, SCSS, Bootstrap 5, Gutenberg, WordPress REST/HTTP API, Transients, Yoast SEO, gtag, Gulp, Docker Compose | [Подробнее](projects/datingtg-landing/README.md) |
+| Слон и Муха | Сайт маркетингового агентства с портфолио, блогом, услугами и специалистами | Перенос с Tilda с сохранением оформления, собственная адаптивная тема WordPress, подробные кейсы и галереи, блог с авторами и оглавлением, связи контента, Gutenberg-блоки, формы и Schema.org с поддержкой Yoast SEO | WordPress, PHP, HTML, CSS, JavaScript, Gutenberg, ACF, Contact Form 7, PhotoSwipe, Schema.org JSON-LD, Docker Compose, MySQL, WP-CLI | [Подробнее](projects/slon-muha/README.md) |
 
 ---
 

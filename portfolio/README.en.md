@@ -13,8 +13,8 @@ Below is an overview of the projects, my contributions, and the technologies inv
 - [Brand and website from scratch — TeploZver](#teplozver).
 - [Website, rebranding, and migration — Eurostroysnab / PKF ASPECT-STROY](#eurostroy-snab).
 - [SaaS: admin dashboard, mobile app, and website — ByggExp](#byggexp).
-- [Web applications — Enplug, Sweetas, Dating — Telegram Mini App](#web-apps).
-- [WordPress and e-commerce — Agapi Boating, Papaton, TG Dating Landing](#wordpress).
+- [Web applications — Enplug, Sweetas, Dating — Telegram Mini App, Livewoman — VK Mini App, Lucy Moment](#web-apps).
+- [WordPress and e-commerce — Agapi Boating, Papaton, TG Dating Landing, Slon i Mukha](#wordpress).
 
 ## Featured case studies
 
@@ -48,7 +48,7 @@ Below is an overview of the projects, my contributions, and the technologies inv
 
 ## Other project summaries
 
-The ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, and Sweetas case studies have been updated from the supplied materials. The remaining descriptions were compiled from my FL.ru portfolio listings and remain drafts; personal contributions and technologies still need clarification. Each project description includes details and source links.
+The ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, Sweetas, Livewoman, Lucy Moment, and Slon i Mukha case studies are based on the supplied materials. The remaining descriptions were compiled from my FL.ru portfolio listings and remain drafts; personal contributions and technologies still need clarification. Each project description includes details and source links.
 
 <a id="byggexp"></a>
 
@@ -73,6 +73,8 @@ Three parts of the same product cover different areas of development:
 | Enplug | Digital signage applications for property listings, business directories, barcodes, and Keyvision news | Admin and display interfaces, Enplug SDK publishing, external APIs, Domain/REA integrations, XML processing, and a Node.js proxy for REA | React, JavaScript, TypeScript, Next.js, MobX, Redux, Mantine, Enplug SDK, Node.js, Express | [Overview and four detailed cases](projects/enplug/README.en.md) |
 | Sweetas / Sweet As Money | An embeddable repayment calculator and online loan application for New Zealand | Calculator and multi-step form frontend, conditional fields, Google Places, application API and server-directed routing, Credit Sense and Lead Market integrations | React 16, JavaScript, MobX, React Router 4, Reactstrap, Bootstrap 4, Sass, Axios, Webpack 4 | [Read more](projects/sweetas/README.en.md) |
 | Dating — Telegram Mini App | A dating application inside Telegram with profiles and AI-generated stories | Primary frontend developer, December 2025–November 2026: architecture, Telegram sign-in, onboarding and verification, feed and filters, profiles, notifications, reports, the AI Stories client module, and Docker deployment with production/staging environments | Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4, Telegram Mini App SDK, Axios, React Context, Docker, VPS | [Read more](projects/dating-mini-app/README.en.md) |
+| Livewoman — VK Mini App | A women's retreat introduction and inquiry form for a personal conversation with the organizer | Frontend and backend: branching questionnaire, responsive interface, contact form and phone mask, submission handling, Resend, VK community messages, community token setup, and Docker build | Next.js 16 App Router, React 19, TypeScript, SCSS, React reducer, Node.js, VK Bridge, VK API, Resend, Docker | [Read more](projects/livewoman-mini-app/README.en.md) |
+| Lucy Moment — Telegram Mini App | An MVP for expressing a wish, scheduling a moment, and completing a short attention ritual | Fullstack: Telegram sign-in, AI refinement, time-window calculations, bot, ritual, history, prompt administration and AI logs, subscription and payment server modules. The MVP uses the free flow; Premium and follow-up are not enabled | Next.js 14 App Router, React 18, TypeScript, Tailwind CSS, Prisma, PostgreSQL, Zod, OpenAI, Telegram Bot API, astronomy-engine, YooKassa, Vitest, Docker | [Read more](projects/lucy-moment/README.en.md) |
 
 <a id="wordpress"></a>
 
@@ -83,6 +85,7 @@ Three parts of the same product cover different areas of development:
 | Agapi Boating | A website for a premium yacht owners’ club | Work on the template, taxonomies, custom fields, and forms | WordPress, JavaScript, HTML, CSS | [Read more](projects/agapi-boating/README.en.md) |
 | Papaton | An online store | Development of a WordPress and WooCommerce store | PHP, WordPress, WooCommerce, jQuery | [Read more](projects/papaton/README.en.md) |
 | TG Dating Landing | The @Dating marketing website with a blog and public Stories | WordPress / Frontend developer, January–September 2026: custom theme, responsive landing page, Gutenberg banner, blog, roadmap, Stories API with pagination and caching, Telegram entry links and analytics events | WordPress, PHP, JavaScript, SCSS, Bootstrap 5, Gutenberg, WordPress REST/HTTP API, Transients, Yoast SEO, gtag, Gulp, Docker Compose | [Read more](projects/datingtg-landing/README.en.md) |
+| Slon i Mukha | A marketing agency website with a portfolio, blog, services, and specialist profiles | Tilda migration preserving the visual identity, a custom responsive WordPress theme, detailed case studies and galleries, blog authors and contents navigation, content relationships, Gutenberg blocks, forms, and Schema.org with Yoast SEO support | WordPress, PHP, HTML, CSS, JavaScript, Gutenberg, ACF, Contact Form 7, PhotoSwipe, Schema.org JSON-LD, Docker Compose, MySQL, WP-CLI | [Read more](projects/slon-muha/README.en.md) |
 
 ---
 
