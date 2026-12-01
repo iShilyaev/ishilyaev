@@ -6,7 +6,7 @@ Full Stack Developer and Tech Lead with 12+ years of software development experi
 
 Below is an overview of the projects, my contributions, and the technologies involved. Follow the “Read more” links for individual project descriptions.
 
-**Contact:** [Telegram](https://t.me/ishilyaev) · [Email](mailto:ishilyaev4@gmail.com) · [LinkedIn](https://www.linkedin.com/in/igor-shiliaev/)
+**Contact:** [Telegram](https://t.me/ishilyaev) · [WhatsApp](https://wa.me/995595279389) · [Email](mailto:ishilyaev4@gmail.com) · [LinkedIn](https://www.linkedin.com/in/igor-shiliaev/)
 
 ## Browse by experience
 

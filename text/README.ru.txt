@@ -8,7 +8,7 @@ Fullstack-инженер с опытом более 12 лет: веду SaaS-п�
 
 Email: ishilyaev4@gmail.com
 Telegram: @ishilyaev
-WhatsApp: +995595279389
+WhatsApp: +995595279389 — https://wa.me/995595279389
 LinkedIn: https://www.linkedin.com/in/igor-shiliaev/
 
 Технический стек

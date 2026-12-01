@@ -6,7 +6,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 Ниже — краткий обзор проектов, моего участия и технологий. По ссылке «Подробнее» можно открыть отдельное описание проекта.
 
-**Связаться:** [Telegram](https://t.me/ishilyaev) · [Email](mailto:ishilyaev4@gmail.com) · [LinkedIn](https://www.linkedin.com/in/igor-shiliaev/)
+**Связаться:** [Telegram](https://t.me/ishilyaev) · [WhatsApp](https://wa.me/995595279389) · [Email](mailto:ishilyaev4@gmail.com) · [LinkedIn](https://www.linkedin.com/in/igor-shiliaev/)
 
 ## Навигация по опыту
 
