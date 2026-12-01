@@ -13,7 +13,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 - [Бренд и сайт с нуля — Теплозверь](#teplozver).
 - [Сайт, ребрендинг и миграция — Евростройснаб / ПКФ АСПЕКТ-СТРОЙ](#eurostroy-snab).
 - [SaaS: веб-панель, мобильное приложение и сайт — ByggExp](#byggexp).
-- [Веб-приложения — Enplug, Sweetas, Dating — Telegram Mini App, Livewoman — VK Mini App, Lucy Moment](#web-apps).
+- [Веб-приложения — Enplug, Sweetas, Dating — Telegram Mini App, Livewoman — VK Mini App, Lucy Moment, Shipit](#web-apps).
 - [WordPress и интернет-магазины — Agapi Boating, Papaton, TG Dating Landing, Слон и Муха](#wordpress).
 
 ## Подробные кейсы
@@ -48,7 +48,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 ## Краткие описания других проектов
 
-Кейсы ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, Sweetas, Livewoman, Lucy Moment и «Слон и Муха» основаны на предоставленных материалах. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
+Кейсы ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, Sweetas, Livewoman, Lucy Moment, «Слон и Муха» и Shipit основаны на предоставленных материалах. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
 
 <a id="byggexp"></a>
 
@@ -75,6 +75,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 | Dating — Telegram Mini App | Приложение для знакомств внутри Telegram с анкетами и AI-историями | Основной frontend-разработчик, декабрь 2025 — ноябрь 2026: архитектура, Telegram-вход, онбординг и верификация, лента и фильтры, профили, уведомления, жалобы, клиентский модуль AI Stories и Docker-деплой с production/staging | Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4, Telegram Mini App SDK, Axios, React Context, Docker, VPS | [Подробнее](projects/dating-mini-app/README.md) |
 | Livewoman — VK Mini App | Знакомство с женской выездной программой и заявка на личный разговор с организатором | Frontend и backend: квиз с ветвлением, адаптивный интерфейс, контактная форма и маска телефона, обработка заявок, Resend, сообщения сообщества VK, настройка community token и Docker-сборка | Next.js 16 App Router, React 19, TypeScript, SCSS, React reducer, Node.js, VK Bridge, VK API, Resend, Docker | [Подробнее](projects/livewoman-mini-app/README.md) |
 | Lucy Moment — Telegram Mini App | MVP для формулировки желания, подбора времени и короткого ритуала внимания | Fullstack: Telegram-вход, AI-уточнение, расчёт временных окон, бот, ритуал, история, админка промптов и AI-логи, серверные модули подписки и оплаты. MVP использует бесплатный сценарий; Premium и follow-up не включены | Next.js 14 App Router, React 18, TypeScript, Tailwind CSS, Prisma, PostgreSQL, Zod, OpenAI, Telegram Bot API, astronomy-engine, YooKassa, Vitest, Docker | [Подробнее](projects/lucy-moment/README.md) |
+| Shipit | Приложение для учёта морских перевозок, автомобилей, документов и счетов | Декабрь 2025: доработка существующего приложения — русская и английская локализация, язык API-запросов и ошибок, проверка и загрузка вложений, частичный успех загрузок, Joi-схемы, toast-уведомления и светлое оформление | Next.js 15 Pages Router, React 19, JavaScript, Tailwind CSS 4, next-i18next, Joi, MongoDB, Mongoose, React Toastify | [Подробнее](projects/shipit/README.md) |
 
 <a id="wordpress"></a>
 
