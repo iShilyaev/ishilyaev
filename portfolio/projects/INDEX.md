@@ -24,6 +24,7 @@
 | Livewoman — VK Mini App | [Русский](livewoman-mini-app/README.md) · [English](livewoman-mini-app/README.en.md) | Frontend and backend development, branching questionnaire, responsive UI, contact form and phone mask, Next.js submission endpoint, Resend email, VK Bridge and community notifications, Docker build |
 | Lucy Moment — Telegram Mini App | [Русский](lucy-moment/README.md) · [English](lucy-moment/README.en.md) | Fullstack MVP, Telegram authentication, AI wish refinement, time-zone-aware scheduling, bot notifications, ritual, PostgreSQL, prompt administration and AI logs; subscription/payment server modules prepared, Premium and follow-up not enabled |
 | Слон и Муха / Slon i Mukha | [Русский](slon-muha/README.md) · [English](slon-muha/README.en.md) | Tilda-to-WordPress migration, custom responsive theme, portfolio and case studies, blog, services and specialist profiles, Gutenberg/ACF content management, inquiry forms and structured data with Yoast SEO support |
+| Agapi Boat Club (Agapi Boating) | [Русский](agapi-boating/README.md) · [English](agapi-boating/README.en.md) | Public WordPress/Elementor website, template, taxonomies, custom fields, inquiry forms, interactive video slider, fleet catalog, locations and commercial sections; booking system outside personal scope |
 | Shipit | [Русский](shipit/README.md) · [English](shipit/README.en.md) | Improvements to an existing maritime shipping application: Russian/English localization, language-aware API errors, photo/document upload validation and partial-success handling, Joi attachment schemas and notifications; December 2025 |
 
 The TeploZver case study was supplied by Igor in Russian and English on 2026-11-30 and replaces the earlier FL.ru draft. Original listing: [FL.ru work 8116484](https://www.fl.ru/user/monnarxx/portfolio/8116484/).
@@ -50,6 +51,8 @@ The Slon i Mukha case study was supplied by Igor in Russian and English on 2026-
 
 The Shipit case study was supplied by Igor in Russian and English on 2026-12-01. It describes frontend improvements and related server validation and API localization work on an existing maritime shipping management application in December 2025.
 
+The Agapi Boat Club (Agapi Boating) case study was supplied by Igor in Russian and English on 2026-12-01 and replaces the earlier FL.ru draft. It describes public website development with WordPress and Elementor; the booking system was outside his scope. Original listing: [FL.ru work 7990053](https://www.fl.ru/user/monnarxx/portfolio/7990053/).
+
 ## Imported portfolio drafts
 
 Status: **unverified drafts**. Imported from public portfolio listings on 2026-11-17. These entries are not approved for publication. Titles and descriptions below reflect source-page claims, not independently verified facts.
@@ -58,7 +61,6 @@ Status: **unverified drafts**. Imported from public portfolio listings on 2026-1
 
 | Draft | Listing | Accessible information |
 |---|---|---|
-| [Agapi Boating](agapi-boating/README.md) | [FL.ru work 7990053](https://www.fl.ru/user/monnarxx/portfolio/7990053/) | Description, contribution and tools |
 | [Papaton](papaton/README.md) | [FL.ru work 7990058](https://www.fl.ru/user/monnarxx/portfolio/7990058/) | Description, contribution and tools |
 
 ### Upwork

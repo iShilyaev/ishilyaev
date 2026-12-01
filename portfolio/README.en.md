@@ -14,7 +14,7 @@ Below is an overview of the projects, my contributions, and the technologies inv
 - [Website, rebranding, and migration — Eurostroysnab / PKF ASPECT-STROY](#eurostroy-snab).
 - [SaaS: admin dashboard, mobile app, and website — ByggExp](#byggexp).
 - [Web applications — Enplug, Sweetas, Dating — Telegram Mini App, Livewoman — VK Mini App, Lucy Moment, Shipit](#web-apps).
-- [WordPress and e-commerce — Agapi Boating, Papaton, TG Dating Landing, Slon i Mukha](#wordpress).
+- [WordPress and e-commerce — Agapi Boat Club, Papaton, TG Dating Landing, Slon i Mukha](#wordpress).
 
 ## Featured case studies
 
@@ -48,7 +48,7 @@ Below is an overview of the projects, my contributions, and the technologies inv
 
 ## Other project summaries
 
-The ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, Sweetas, Livewoman, Lucy Moment, Slon i Mukha, and Shipit case studies are based on the supplied materials. The remaining descriptions were compiled from my FL.ru portfolio listings and remain drafts; personal contributions and technologies still need clarification. Each project description includes details and source links.
+The ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, Sweetas, Livewoman, Lucy Moment, Slon i Mukha, Shipit, and Agapi Boat Club case studies are based on the supplied materials. The remaining descriptions were compiled from my FL.ru portfolio listings and remain drafts; personal contributions and technologies still need clarification. Each project description includes details and source links.
 
 <a id="byggexp"></a>
 
@@ -83,7 +83,7 @@ Three parts of the same product cover different areas of development:
 
 | Project | Product | Contribution | Stack | Description |
 | --- | --- | --- | --- | --- |
-| Agapi Boating | A website for a premium yacht owners’ club | Work on the template, taxonomies, custom fields, and forms | WordPress, JavaScript, HTML, CSS | [Read more](projects/agapi-boating/README.en.md) |
+| Agapi Boat Club (Agapi Boating) | Public website for an international boat club: memberships, charter, fleet, locations, and boat sales | Public website development, Elementor pages, template, taxonomies, custom fields, forms, and an interactive video slider; the booking system was outside my scope | WordPress, Elementor, taxonomies, custom fields, forms, video slider | [Read more](projects/agapi-boating/README.en.md) |
 | Papaton | An online store | Development of a WordPress and WooCommerce store | PHP, WordPress, WooCommerce, jQuery | [Read more](projects/papaton/README.en.md) |
 | TG Dating Landing | The @Dating marketing website with a blog and public Stories | WordPress / Frontend developer, January–September 2026: custom theme, responsive landing page, Gutenberg banner, blog, roadmap, Stories API with pagination and caching, Telegram entry links and analytics events | WordPress, PHP, JavaScript, SCSS, Bootstrap 5, Gutenberg, WordPress REST/HTTP API, Transients, Yoast SEO, gtag, Gulp, Docker Compose | [Read more](projects/datingtg-landing/README.en.md) |
 | Slon i Mukha | A marketing agency website with a portfolio, blog, services, and specialist profiles | Tilda migration preserving the visual identity, a custom responsive WordPress theme, detailed case studies and galleries, blog authors and contents navigation, content relationships, Gutenberg blocks, forms, and Schema.org with Yoast SEO support | WordPress, PHP, HTML, CSS, JavaScript, Gutenberg, ACF, Contact Form 7, PhotoSwipe, Schema.org JSON-LD, Docker Compose, MySQL, WP-CLI | [Read more](projects/slon-muha/README.en.md) |
