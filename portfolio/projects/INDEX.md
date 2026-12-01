@@ -55,13 +55,7 @@ The Agapi Boat Club (Agapi Boating) case study was supplied by Igor in Russian a
 
 ## Imported portfolio drafts
 
-Status: **unverified drafts**. Imported from public portfolio listings on 2026-11-17. These entries are not approved for publication. Titles and descriptions below reflect source-page claims, not independently verified facts.
-
-### FL.ru
-
-| Draft | Listing | Accessible information |
-|---|---|---|
-| [Papaton](papaton/README.md) | [FL.ru work 7990058](https://www.fl.ru/user/monnarxx/portfolio/7990058/) | Description, contribution and tools |
+No imported portfolio drafts remain.
 
 ### Upwork
 
@@ -72,7 +66,3 @@ Profile: [Upwork freelancer profile](https://www.upwork.com/freelancers/~017c63b
 - No cross-platform duplicates could be confirmed because Upwork project details were inaccessible.
 - The three ByggExp listings describe the website, admin dashboard and mobile app of the same SaaS product.
 - No other duplicate is evident from the accessible titles.
-
-### Required confirmation before finalizing imported drafts
-
-For each imported draft, confirm ownership/association, personal role and contributions, technologies actually used by Igor, timeframe/team, outcomes or metrics, client/name disclosure permission, and permission to publish details and links. Do not infer these from a profile listing.

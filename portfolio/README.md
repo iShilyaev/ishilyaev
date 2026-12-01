@@ -14,7 +14,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 - [Сайт, ребрендинг и миграция — Евростройснаб / ПКФ АСПЕКТ-СТРОЙ](#eurostroy-snab).
 - [SaaS: веб-панель, мобильное приложение и сайт — ByggExp](#byggexp).
 - [Веб-приложения — Enplug, Sweetas, Dating — Telegram Mini App, Livewoman — VK Mini App, Lucy Moment, Shipit](#web-apps).
-- [WordPress и интернет-магазины — Agapi Boat Club, Papaton, TG Dating Landing, Слон и Муха](#wordpress).
+- [WordPress и интернет-магазины — Agapi Boat Club, TG Dating Landing, Слон и Муха](#wordpress).
 
 ## Подробные кейсы
 
@@ -48,7 +48,7 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 ## Краткие описания других проектов
 
-Кейсы ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, Sweetas, Livewoman, Lucy Moment, «Слон и Муха», Shipit и Agapi Boat Club основаны на предоставленных материалах. Остальные описания собраны из карточек моего портфолио на FL.ru и пока имеют статус черновиков: границы личного участия и стек требуют уточнения. Подробности и ссылки на источники — внутри каждого проекта.
+Кейсы ByggExp, Dating — Telegram Mini App, TG Dating Landing, Enplug, Sweetas, Livewoman, Lucy Moment, «Слон и Муха», Shipit и Agapi Boat Club основаны на предоставленных материалах. Подробности и ссылки на источники — внутри каждого проекта.
 
 <a id="byggexp"></a>
 
@@ -84,7 +84,6 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 | Проект | Что за продукт | Участие | Стек | Описание |
 | --- | --- | --- | --- | --- |
 | Agapi Boat Club (Agapi Boating) | Публичный сайт международного лодочного клуба: членство, чартер, флот, локации и продажа лодок | Разработка публичного сайта, страницы на Elementor, шаблон, таксономии, кастомные поля, формы и интерактивный видеослайдер; система бронирования не входила в мою работу | WordPress, Elementor, таксономии, кастомные поля, формы, видеослайдер | [Подробнее](projects/agapi-boating/README.md) |
-| Papaton | Интернет-магазин | Разработка магазина на WordPress и WooCommerce | PHP, WordPress, WooCommerce, jQuery | [Подробнее](projects/papaton/README.md) |
 | TG Dating Landing | Маркетинговый сайт @Dating с блогом и публичными Stories | WordPress / Frontend developer, январь–сентябрь 2026: кастомная тема, адаптивный лендинг, Gutenberg-блок баннера, блог, roadmap, Stories API с пагинацией и кешированием, переходы в Telegram и события аналитики | WordPress, PHP, JavaScript, SCSS, Bootstrap 5, Gutenberg, WordPress REST/HTTP API, Transients, Yoast SEO, gtag, Gulp, Docker Compose | [Подробнее](projects/datingtg-landing/README.md) |
 | Слон и Муха | Сайт маркетингового агентства с портфолио, блогом, услугами и специалистами | Перенос с Tilda с сохранением оформления, собственная адаптивная тема WordPress, подробные кейсы и галереи, блог с авторами и оглавлением, связи контента, Gutenberg-блоки, формы и Schema.org с поддержкой Yoast SEO | WordPress, PHP, HTML, CSS, JavaScript, Gutenberg, ACF, Contact Form 7, PhotoSwipe, Schema.org JSON-LD, Docker Compose, MySQL, WP-CLI | [Подробнее](projects/slon-muha/README.md) |
 
