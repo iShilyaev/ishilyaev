@@ -8,6 +8,8 @@ Below is an overview of the projects, my contributions, and the technologies inv
 
 **Contact:** [Telegram](https://t.me/ishilyaev) · [WhatsApp](https://wa.me/995595279389) · [Email](mailto:ishilyaev4@gmail.com) · [LinkedIn](https://www.linkedin.com/in/igor-shiliaev/)
 
+**CV:** [View Fullstack Developer CV (PDF)](https://github.com/iShilyaev/ishilyaev/blob/main/cv/CV%20Igor%20Shilyaev%20-%20Middle%20Fullstack.pdf).
+
 ## Browse by experience
 
 - [Brand and website from scratch — TeploZver](#teplozver).

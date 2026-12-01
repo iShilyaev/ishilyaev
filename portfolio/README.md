@@ -8,6 +8,8 @@ Full Stack Developer и Tech Lead с опытом разработки боле�
 
 **Связаться:** [Telegram](https://t.me/ishilyaev) · [WhatsApp](https://wa.me/995595279389) · [Email](mailto:ishilyaev4@gmail.com) · [LinkedIn](https://www.linkedin.com/in/igor-shiliaev/)
 
+**CV:** [Посмотреть резюме Fullstack-разработчика (PDF)](https://github.com/iShilyaev/ishilyaev/blob/main/cv/CV%20Igor%20Shilyaev%20-%20Middle%20Fullstack.pdf).
+
 ## Навигация по опыту
 
 - [Бренд и сайт с нуля — Теплозверь](#teplozver).
