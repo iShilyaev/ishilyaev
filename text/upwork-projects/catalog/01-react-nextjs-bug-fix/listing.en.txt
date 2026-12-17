@@ -1,0 +1,57 @@
+TITLE (after “You will get”)
+a verified fix for a React or Next.js bug
+
+CATEGORY | DELIVERABLE (closest available match)
+Website Maintenance | Bug Fix
+
+SEARCH TAGS
+React, Next.js, TypeScript, Bug Fix, Debugging
+
+TIERS
+Starter | $95 | 3 days | 1 revision
+One UI Bug
+Fix one reproducible UI bug on one screen.
+
+Standard | $175 | 5 days | 1 revision
+One Broken Flow
+Fix one form or upload flow across the UI and existing API.
+
+Advanced | $295 | 7 days | 2 revisions
+Two Related Bugs
+Fix up to two related bugs and test the affected flow.
+
+OPTIONAL ADD-ON
+One automated regression test in your existing test suite | $65 | +2 days
+
+REQUIRED INPUTS
+1. Describe what happens, what you expected, and the exact steps to reproduce.
+2. Name the affected screen, browser and device. A screenshot or redacted error log is helpful if available.
+3. Provide the source files or repository access through an approved method, plus setup steps and React or Next.js version. Do not post passwords or production secrets.
+
+PROJECT SUMMARY
+Have a React or Next.js app where a form won't submit, an upload fails, or a screen shows the wrong state? I'll reproduce the issue, trace it to the relevant code, and fix the agreed behavior in your existing app. You'll receive the code changes, a short explanation, and steps to verify the fix. Starter is for one reproducible UI bug. Standard covers one form or upload flow that crosses the frontend and an existing API. Advanced covers up to two related issues in the same flow. Send me the expected behavior and steps to reproduce before ordering. New features, major upgrades, and production deployment are outside these packages.
+
+On Shipit, I improved file uploads so valid files could go through even when another file failed validation.
+
+PROJECT STEPS
+Reproduce the issue
+I run the reported sequence in a test environment and record the first point where the actual behavior differs.
+
+Trace and patch
+I isolate the cause and change the affected code, checking the existing API contract where relevant.
+
+Verify the fix
+I repeat the failing sequence and a nearby success case, then package the patch with verification steps.
+
+FAQ
+Can you fix issues that only happen in production?
+Message me first with the steps and a sanitized log. I need a safe way to reproduce the behavior before I can confirm a package.
+
+Will you deploy the fix?
+Deployment is not included. I deliver a patch or a branch for you to review and test.
+
+What counts as a revision?
+A change needed to meet the original agreed behavior. A new issue is a separate scope.
+
+When can you start?
+I can start once I have the required materials and access. Please flag any deadline before ordering.

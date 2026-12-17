@@ -1,0 +1,32 @@
+EMPLOYMENT HISTORY — proposed copy based on the CV
+Confirm current employment and the employer name for the ELMA365 role before posting. For Keyvision, use either one combined entry or the three individual roles below.
+
+eQuest | Full Stack Engineer | February 2026 – Present
+I work on a job distribution platform that connects recruiting systems with job boards so employers can publish vacancies across multiple channels.
+
+Keyvision | Middle Frontend Engineer → Senior Frontend Engineer → Tech Lead | June 2018 – February 2026
+I built a React dashboard for property management and later developed a Next.js client dashboard. I migrated both dashboards to API v2, updating 1,300+ requests. As Tech Lead, I led four developers delivering and supporting 20+ client applications and coordinated work across frontend, backend and design.
+
+KEYVISION — separate entries
+
+Keyvision | Tech Lead | May 2025 – February 2026
+I led a team of four developers delivering and supporting 20+ client applications. I standardized code reviews, coordinated frontend, backend and design work, and hired and onboarded two developers.
+
+Keyvision | Senior Frontend Engineer | October 2021 – May 2025
+I built a Next.js and TypeScript client dashboard and developed two UI kits with 50+ components. I migrated the management and client dashboards to API v2, updating over 1,300 requests. Server-side rendering and bundle optimization reduced initial load time by 50%.
+
+Keyvision | Middle Frontend Engineer | June 2018 – October 2021
+I built a React and MobX dashboard for managing properties and requests, created a design system and delivered 40+ features. I optimized the Webpack configuration, cutting build times by 40%.
+
+EARLIER ROLES
+
+Elewise | Middle Frontend Engineer | December 2017 – June 2018
+I implemented drag-and-drop interactions in a low-code interface builder, developed a UI kit with React and Ant Design, and connected the React frontend to a C# backend. I also migrated legacy ELMA 3 components.
+
+Fastdev | Frontend Engineer | June 2015 – August 2017
+I contributed to 15+ client projects, from responsive interfaces to single-page applications built with React and Angular. I also built an interactive banner editor using D3.js.
+
+EDUCATION
+Izhevsk State Technical University (ISTU)
+Engineer’s degree, Automated Data Processing and Control Systems
+2010–2016

@@ -1,0 +1,17 @@
+Project title
+ByggExp | Next.js Dashboard for Construction Teams
+
+Your role
+Frontend developer on the construction SaaS dashboard team
+
+Project description
+A construction manager needs to see which crews are available before assigning work. I built shift calendars and scheduling views, added live work status to employee lists, and connected those screens to the existing API. I migrated the dashboard from Vite to Next.js and created shared tables and form controls for projects, invoices and quotes. Navigation follows each team member’s role.
+
+Skills and deliverables
+Next.js, React, JavaScript, API Integration, Ant Design
+
+Image 1 caption
+Illustrative shift calendar with fictional crews and working hours.
+
+Image 2 caption
+A workflow diagram showing how different roles use the same project.

@@ -1,0 +1,60 @@
+TITLE (after “You will get”)
+a working REST API integration for your React or Next.js app
+
+CATEGORY | DELIVERABLE (closest available match)
+API Integration | API Integration
+
+SEARCH TAGS
+REST API, API Integration, React, Next.js, Node.js
+
+TIERS
+Starter | $149 | 4 days | 1 revision
+Read Data
+Connect one GET endpoint and show loading and error states.
+
+Standard | $275 | 7 days | 1 revision
+Read and Write
+Connect up to two existing endpoints in one workflow.
+
+Advanced | $425 | 10 days | 2 revisions
+Server Integration
+Connect up to three endpoints and add one Node.js server route.
+
+OPTIONAL ADD-ON
+One extra GET endpoint on the same screen and API | $85 | +2 days
+
+REQUIRED INPUTS
+1. Share the API documentation, endpoints and methods in scope, and sample request and response payloads.
+2. Describe which app screens should show or submit the data and how error cases should behave.
+3. Provide the code or approved repository access and a test environment. Use placeholders for secrets in shared examples.
+
+PROJECT SUMMARY
+I will connect your existing React or Next.js app to a documented REST API. I can display API data, wire up a form, and handle loading, empty, and error states. Starter covers one read endpoint. Standard covers up to two existing endpoints in one workflow, such as loading and submitting a form. Advanced covers up to three endpoints and one server-side Node.js route when credentials need to stay off the frontend. I deliver the source changes, setup notes, and a short test checklist. New authentication systems, payments, undocumented APIs, and a full backend rebuild are outside these packages.
+
+On ByggExp, I connected dashboard screens to an existing API as part of the frontend team. Send the endpoint list and a redacted sample response so I can check the scope.
+
+PROJECT STEPS
+Check the contract
+I compare the documentation with sandbox responses and map the fields to the agreed screen.
+
+Connect the workflow
+I implement requests and UI states, adding the agreed server route for Advanced.
+
+Exercise edge cases
+I test success and failure responses, then prepare setup instructions and a checklist for your team.
+
+FAQ
+Does the API have to exist?
+Yes. Please provide documentation and a sandbox or safe test environment. Advanced can add one server-side route for the integration.
+
+Can you use an API key?
+Yes, with an existing secure backend or the server route included in Advanced. Do not post secrets in the order form.
+
+Do you deploy to production?
+No. I provide the changes and configuration notes for your team or hosting workflow.
+
+What does a revision cover?
+One round of consolidated feedback on the agreed scope. New functionality requires a separate estimate.
+
+When can you start?
+I can start once I have the required materials and access. Please flag any deadline before ordering.

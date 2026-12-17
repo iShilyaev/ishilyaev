@@ -1,0 +1,16 @@
+TITLE
+Senior React & Next.js Developer | Bug Fixes & API Integration
+
+OVERVIEW
+I fix broken forms, uploads and API calls in React and Next.js apps. I also turn finished Figma designs into responsive pages that fit your existing codebase.
+
+On Shipit, I changed how multi-file uploads handle errors. Valid documents keep uploading, and users can see which files failed and retry them. On ByggExp, I worked with the frontend team to migrate a dashboard to Next.js and connect it to the existing API.
+
+At Keyvision, I updated 1,300+ API calls across two dashboards during a migration to API v2. I later led a team of four developers. For a bug fix, I start by reproducing the issue and agreeing on what should happen. You get the code changes, a short explanation and steps to verify the result.
+
+If your marketing team needs to update a landing page directly, I can also build it in WordPress using Gutenberg or Elementor.
+
+Send me the failing steps, a redacted API response or the Figma frames you want built. I’ll suggest a scope and flag any dependencies before we start.
+
+SKILLS (choose matching labels)
+React, Next.js, TypeScript, JavaScript, Bug Fix, API Integration, REST API, Front-End Development, Responsive Design, Node.js, CSS 3, HTML5, WordPress, Elementor, Landing Page

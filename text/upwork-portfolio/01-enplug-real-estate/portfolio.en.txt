@@ -1,0 +1,17 @@
+Project title
+Enplug Real Estate | Property Listings for Digital Displays
+
+Your role
+React developer for the admin dashboard, display player and API integrations
+
+Project description
+Real estate teams needed to publish listings from two providers to the same set of displays. I integrated Domain’s JSON feed and REA’s XML exports, built a Node.js proxy for OAuth, and handled differences in property and agent data. In the React dashboard, staff can filter homes for sale or rent, assign listings to screens and preview portrait or landscape layouts. I also worked on the player that rotates listings on each display.
+
+Skills and deliverables
+React, Node.js, API Integration, XML, OAuth
+
+Image 1 caption
+Property cards with separate filters for listings to buy and rent.
+
+Image 2 caption
+The table shows which listings are already assigned to displays.

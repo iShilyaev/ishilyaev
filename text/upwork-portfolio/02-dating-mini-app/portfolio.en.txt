@@ -1,0 +1,20 @@
+Project title
+Dating | Telegram Mini App with AI Stories
+
+Your role
+Primary frontend developer for the Telegram Mini App
+
+Project description
+I built the Next.js frontend for a dating app that runs inside Telegram. I connected sign-in, profile setup, camera verification and matching filters to the existing API. For AI Stories, I built the editor, preview and publishing flow. People can leave the editor and return to their draft without losing their text or mood selection. I also adapted the layout to Telegram’s keyboard and back button.
+
+Skills and deliverables
+Next.js, React, TypeScript, Telegram API, API Integration
+
+Image 1 caption
+The welcome screen opens the onboarding flow inside Telegram.
+
+Image 2 caption
+Two steps in the profile setup flow, from the introduction to completion.
+
+Image 3 caption
+How a writer can return to a draft before publishing an AI story.

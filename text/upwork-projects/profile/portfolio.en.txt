@@ -1,0 +1,23 @@
+Shipit | File upload validation and recovery
+Role — React and Next.js developer
+Skills — React, Next.js, JavaScript, Debugging, Form Validation
+
+When a user selected several documents, one invalid file could complicate the whole upload. I added size and format checks so valid files could continue uploading. Users see how many files went through, which ones failed and why. They can also select the same file again after an error. I localized the feedback in English and Russian.
+
+ByggExp | Next.js website and multilingual blog
+Role — Frontend developer on a product team
+Skills — Next.js, React, Front-End Development, API Integration, Technical SEO
+
+I integrated the landing page into the Next.js site and worked on sign-in and company registration. I also implemented multilingual blog features and tools for managing articles and SEO metadata. To make releases easier to verify, I configured automated deployment with health checks and rollback.
+
+Agapi Boat Club | Editable WordPress site
+Role — WordPress developer
+Skills — WordPress, Elementor, Web Development, Landing Page, PHP
+
+Agapi needed to present boats and locations and give visitors a way to inquire. I built public website sections with WordPress and Elementor, organized the fleet catalog using taxonomies and custom fields, and implemented inquiry forms. Editors can update the content through WordPress. My scope covered the public website and inquiry flow.
+
+ByggExp | Connecting a dashboard to an existing API
+Role — Frontend developer on the dashboard team
+Skills — React, Next.js, TypeScript, REST API, API Integration
+
+I worked on the migration from Vite to Next.js and connected dashboard screens to the existing backend. I helped build shared UI components and implemented business workflows using the API. My contribution focused on how the dashboard displays and updates data, with the backend maintained separately.

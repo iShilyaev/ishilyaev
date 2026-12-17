@@ -1,0 +1,17 @@
+Project title
+ByggExp | GPS Time Tracking in React Native and Expo
+
+Your role
+React Native developer on the mobile product team
+
+Project description
+For construction crews, crossing a job site boundary can start or end a shift. I worked on GPS check-in and check-out, synchronized the timer with the active project and prevented repeated completion events from closing the same shift twice. I also built shift history and report export screens, and connected tasks, photos and documents to the shared API.
+
+Skills and deliverables
+React Native, Expo, JavaScript, Mobile App Development, API Integration
+
+Image 1 caption
+Illustrative shift timer showing how location events affect a shift.
+
+Image 2 caption
+The Swedish shift history screen includes calendar filters and an export action.

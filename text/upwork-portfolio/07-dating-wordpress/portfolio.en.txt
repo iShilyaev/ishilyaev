@@ -1,0 +1,17 @@
+Project title
+Dating | Custom WordPress Theme and Stories API
+
+Your role
+WordPress and PHP developer for the product website
+
+Project description
+A reader on the public Dating website can open a story author’s profile inside the Telegram Mini App. I built that handoff with deep links and connected the WordPress theme to an external Stories API. The site renders cards on the server, caches successful responses for ten minutes and supports pagination when the API omits the total. I also built the responsive homepage, an editable Gutenberg banner and blog templates.
+
+Skills and deliverables
+WordPress, PHP, Gutenberg, API Integration, JavaScript
+
+Image 1 caption
+An English product page showing how stories work in the app.
+
+Image 2 caption
+The server-side feed keeps navigation available even without a total count.

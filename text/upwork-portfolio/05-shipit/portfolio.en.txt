@@ -1,0 +1,17 @@
+Project title
+Shipit | File Uploads and Localized Errors in Next.js
+
+Your role
+Frontend developer responsible for file uploads and API validation changes
+
+Project description
+When shipping teams attach several documents to a vehicle record, one bad file should not force them to repeat the entire upload. I added file type and size checks so valid files continue uploading. Users see which files failed and can select the same file again after correcting it. I also aligned server validation with the attachment data and made vehicle errors follow the user’s English or Russian language setting.
+
+Skills and deliverables
+Next.js, React, JavaScript, Bug Fix, Form Validation
+
+Image 1 caption
+Demonstration of a mixed upload with two accepted files and one rejected file.
+
+Image 2 caption
+How an error message follows the language selected in the application.

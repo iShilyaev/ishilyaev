@@ -1,0 +1,17 @@
+Project title
+Sweet As Money | React Calculator and Loan Application
+
+Your role
+Frontend developer for the calculator, application forms and integrations
+
+Project description
+I built an embeddable React calculator that updates the weekly estimate as users adjust the amount and term. Those choices carry into a multi-step application, so applicants can review them before submitting. I used MobX to retain answers, integrated Google Places for addresses and connected the form to the application API. The server response determines whether users see confirmation or continue with a partner.
+
+Skills and deliverables
+React, JavaScript, API Integration, Form Validation, Google Places API
+
+Image 1 caption
+The calculator updates the weekly estimate when either slider moves.
+
+Image 2 caption
+The selected amount and term stay available for the final review.

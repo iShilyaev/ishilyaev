@@ -1,0 +1,17 @@
+Project title
+Agapi Boat Club | WordPress Fleet Catalog and Membership Pages
+
+Your role
+WordPress and Elementor developer for the public website
+
+Project description
+People looking for a boat might start with a destination, a membership plan or a particular model. I connected those paths on Agapi’s WordPress site. I built Elementor pages, structured the fleet catalog with taxonomies and custom fields, and created inquiry forms. I also implemented an interactive video slider to show the boats in use. My work covered the public website and inquiries. A separate system handled bookings.
+
+Skills and deliverables
+WordPress, Elementor, Web Development, CMS Development, Responsive Design
+
+Image 1 caption
+The club homepage introduces the fleet, locations and membership options.
+
+Image 2 caption
+An image-led section of the homepage presents the boating experience.

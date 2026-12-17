@@ -1,0 +1,60 @@
+TITLE (after “You will get”)
+an editable WordPress landing page for your business
+
+CATEGORY | DELIVERABLE (closest available match)
+WordPress Development | Landing Page
+
+SEARCH TAGS
+WordPress, Elementor, Gutenberg, Landing Page, Responsive Design
+
+TIERS
+Starter | $399 | 6 days | 1 revision
+Starter Landing
+One editable page with up to three sections using your design and assets.
+
+Standard | $549 | 9 days | 2 revisions
+Lead Capture
+Up to five sections and one email inquiry form.
+
+Advanced | $749 | 12 days | 2 revisions
+Full Landing
+Up to seven sections, email form, and launch on your hosting.
+
+OPTIONAL ADD-ON
+One additional editable content section | $85 | +2 days
+
+REQUIRED INPUTS
+1. Share your design or reference layout, final copy, logo, and images you have the right to use.
+2. Specify page sections, primary call to action, and Gutenberg or Elementor preference.
+3. Describe your WordPress setup and staging access. Include the fields and email routing for a form, or deployment details for a launch, if applicable. Do not send passwords here.
+
+PROJECT SUMMARY
+I will build a responsive WordPress landing page your team can edit without touching code. I can work with a supplied design or a layout we agree on before the order, using Gutenberg or Elementor. Starter covers up to three sections. Standard adds more sections and a simple email inquiry form. Advanced includes up to seven sections, the form, and launch on your existing WordPress hosting after approval. You provide final text, images, and any required paid licenses. Custom branding, copywriting, online stores, booking systems, and multi-step calculators are separate projects.
+
+For Agapi Boat Club, I built editable website sections and inquiry forms in WordPress with Elementor. Send the section list and preferred editor so I can check the scope.
+
+PROJECT STEPS
+Plan editable sections
+I map the supplied content to blocks or widgets and check theme and plugin compatibility.
+
+Build and test
+I build the responsive page on staging, check the CTA and test form delivery where included.
+
+Prepare the handover
+I provide editing notes. For Advanced, I also publish the approved page on the agreed host and check it live.
+
+FAQ
+Can I update the page myself?
+Yes. I will show you where to edit the sections and hand over short editing notes.
+
+Is the form included?
+One email inquiry form is included in Standard and Advanced. CRM or spreadsheet connections are quoted separately.
+
+Will you work on my live site?
+I prefer an approved staging copy. Advanced includes launch only after you approve the page and confirm the target hosting.
+
+What does a revision cover?
+One round of consolidated feedback on the agreed scope. New functionality requires a separate estimate.
+
+When can you start?
+I can start once I have the required materials and access. Please flag any deadline before ordering.

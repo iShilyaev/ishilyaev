@@ -1,0 +1,17 @@
+Project title
+ByggExp | Multilingual Next.js Website and Blog
+
+Your role
+Frontend developer on the public website team
+
+Project description
+ByggExp needed a public site where visitors could register a company and editors could publish articles in three languages. I integrated the landing page into Next.js and built the registration and sign-in flows. I added localized blog routes and an editor for drafts, publication and search metadata. I also configured deployment checks that roll back a release if the site fails to respond.
+
+Skills and deliverables
+Next.js, React, TypeScript, Technical SEO, Front-End Development
+
+Image 1 caption
+The English homepage introduces the product and the demo request.
+
+Image 2 caption
+The publishing workflow for Swedish, English and Russian articles.
