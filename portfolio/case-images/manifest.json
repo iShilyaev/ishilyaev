@@ -1,0 +1,1160 @@
+{
+  "unique_images": 113,
+  "cases": 14,
+  "bytes": 78232715,
+  "copied": 92,
+  "linked_existing": 21,
+  "review_only": 41,
+  "images": [
+    {
+      "case": "enplug-real-estate",
+      "path": "../../text/upwork-portfolio/01-enplug-real-estate/01-cover.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "c61d64673419ba9afc3ef5dd6c6f66ca4f682557a4e06f5a7dff816025ef1cec",
+      "bytes": 299722,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "enplug-real-estate",
+      "path": "../../text/upwork-portfolio/01-enplug-real-estate/02-detail.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "5ca693c9c7c7916747139c92adc15c3f9dc37e99efbdff2631df509b628ec06b",
+      "bytes": 203928,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "../../text/upwork-portfolio/02-dating-mini-app/01-cover.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "754877118952478e4433b6d3d898718f24ae4f4fdf4c4471f709358bb496512d",
+      "bytes": 189695,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "../../text/upwork-portfolio/02-dating-mini-app/02-detail.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "e87fd326df67474c0ac7cddc5ecf89a91753a5e68131bee96181cb312567b41a",
+      "bytes": 225016,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "../../text/upwork-portfolio/02-dating-mini-app/03-workflow.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "84be971cbfafbf512adec984b4e995826fd6cb633f4b7431298c44b2445ffb7b",
+      "bytes": 196688,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "agapi",
+      "path": "../../text/upwork-portfolio/03-agapi/01-cover.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "8d443d8be6f661d1bcef617f254c10993011964a9c61036235b7c130d3168ab6",
+      "bytes": 365938,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "agapi",
+      "path": "../../text/upwork-portfolio/03-agapi/02-detail.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "5a63dff60aeac9afc494ffa342f782e69083054ef6a7b68c735b8c68db708755",
+      "bytes": 354995,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "byggexp-dashboard",
+      "path": "../../text/upwork-portfolio/04-byggexp-dashboard/01-cover.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "36f765fc321b75a09113000d927cadc4c5959862f38af5667dd5f26883a522cb",
+      "bytes": 149594,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "byggexp-dashboard",
+      "path": "../../text/upwork-portfolio/04-byggexp-dashboard/02-detail.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "420b8ed95a47283556862b96b285a13e93dc5d74c578d50320f056c7cba62f02",
+      "bytes": 196519,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "shipit",
+      "path": "../../text/upwork-portfolio/05-shipit/01-cover.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "7e9255cdf1773c5c76630a60577ff26e6e832af626212e46a39e4a6528b3d9d0",
+      "bytes": 156651,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "shipit",
+      "path": "../../text/upwork-portfolio/05-shipit/02-detail.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "ec8277c0209d7b1a2bc2379f978752db21dfe46ce5e8facedfd44ec7e77226e3",
+      "bytes": 210916,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "byggexp-mobile",
+      "path": "../../text/upwork-portfolio/06-byggexp-mobile/01-cover.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "aea19e259c4cd2e92fee528259445e24aed370eb0aca00b1e7abeb22d504d8bb",
+      "bytes": 175376,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "byggexp-mobile",
+      "path": "../../text/upwork-portfolio/06-byggexp-mobile/02-detail.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "1d3b0671a7dd7ee8809e23849c3a1dde12f894fe01671ba35372be6b0c9dbc82",
+      "bytes": 221874,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "dating-website",
+      "path": "../../text/upwork-portfolio/07-dating-wordpress/01-cover.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "ba6fa73591ceba42241ec60eea8c384fcaee3d5cc3c4a883f5148e7eca38cabd",
+      "bytes": 243460,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "dating-website",
+      "path": "../../text/upwork-portfolio/07-dating-wordpress/02-detail.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "4aaad07e5ea7aee121dc636a10250fb9494c10732740d84c24e9482acef165e7",
+      "bytes": 219702,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "sweet-as-money",
+      "path": "../../text/upwork-portfolio/08-sweet-as-money/01-cover.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "ad0a4d9b5ab4c5fd3c6e239ec440a45df4f44e771e3c007bd4c6e81b34ac89d1",
+      "bytes": 177598,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "sweet-as-money",
+      "path": "../../text/upwork-portfolio/08-sweet-as-money/02-detail.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "d5ad03ba19d0a652f7fc46c65a9dd3ddf6086303d2b43360671f2aede66a0b6e",
+      "bytes": 204671,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "byggexp-website",
+      "path": "../../text/upwork-portfolio/09-byggexp-web/01-cover.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "7e5e56703cf5953d4177dc42f6f1cf3805f66f4f7e42737a2cda5eae3acc29ee",
+      "bytes": 202748,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "byggexp-website",
+      "path": "../../text/upwork-portfolio/09-byggexp-web/02-detail.jpg",
+      "kind": "Упаковка Upwork, английский",
+      "source": "iShilyaev / Upwork",
+      "sha256": "75300e361c2c89cb87ba29a2f1354f70d83107c8207489ed8e88448dd9bc9451",
+      "bytes": 217842,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "shipit",
+      "path": "../../text/fl-portfolio/shipit-cover-ru.png",
+      "kind": "Обложка FL.ru, русский",
+      "source": "iShilyaev / FL.ru",
+      "sha256": "b62e1d591674796cb767d2b5fdfe9ebf8a2542edbeea6c5fc8b18329e625a644",
+      "bytes": 110916,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "shipit",
+      "path": "../../text/fl-portfolio/shipit-cover-ru.svg",
+      "kind": "Обложка FL.ru, русский",
+      "source": "iShilyaev / FL.ru",
+      "sha256": "0998b5bb91567eef9718473247dda9936c37b76ae152ddb97f5a8dc243b36c8d",
+      "bytes": 2308,
+      "review_before_publish": false,
+      "stored_in_existing_folder": true
+    },
+    {
+      "case": "agapi",
+      "path": "cases/agapi/website/agapi-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "fd0b8388f427e379cd502df40bb0e55bff93d5558c0895a6a9f678fcb3a27a81",
+      "bytes": 189280,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "agapi",
+      "path": "cases/agapi/website/agapi-full.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "faaa4adf1fe509fee43a2c50b48f20bca6e4fa156665a4eb5af6fbcfb06fd855",
+      "bytes": 1054102,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "agapi",
+      "path": "cases/agapi/website/agapi-home.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "7968790c54ae3e612823d8b0c9c96da297f68fda639b7f7bb6fe5b887f4b3fd3",
+      "bytes": 391466,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "eurostroy-snab",
+      "path": "cases/eurostroy-snab/website/aspect-stroy-home.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "236d0107e2c39163048b66b3bbc67f7fc8100bd0c6f2216593621f139bdcf95a",
+      "bytes": 710466,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-mobile",
+      "path": "cases/byggexp-mobile/website/byggexp-app-schedule.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "5209e01572f1fe5dfb79602780eb2838626eb9beb3bc6aa8be43ba5c1088598d",
+      "bytes": 68234,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-mobile",
+      "path": "cases/byggexp-mobile/website/byggexp-app-time.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "92891115919d6b0cf81c3a30c6547724178400e7d0609f1217dd012541fa921d",
+      "bytes": 59324,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-website",
+      "path": "cases/byggexp-website/archive-variants/byggexp-cover-v1.webp",
+      "kind": "Прежняя версия сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "1834a5912d4ee809271632aac00eae5e0b541302ad339b8b8cea3381cd638311",
+      "bytes": 100476,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-dashboard",
+      "path": "cases/byggexp-dashboard/website/byggexp-dashboard-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "576fcc425e10c03decaa1a6309f6499e3dba6a63240823dc3b920fcb6d878d8c",
+      "bytes": 102428,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-dashboard",
+      "path": "cases/byggexp-dashboard/website/byggexp-dashboard-project.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "7cb72799f9e490953baa67baacf6a217c82e0b0faa110f81bbc90f3adf485bb4",
+      "bytes": 89238,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-dashboard",
+      "path": "cases/byggexp-dashboard/website/byggexp-dashboard-schedule.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "979f011134429e1472701517c3fda83df1bc867b605e8b01820ecf45e386f163",
+      "bytes": 106610,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-website",
+      "path": "cases/byggexp-website/archive-variants/byggexp-home.webp",
+      "kind": "Прежняя версия сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "f2c55defe40f8f00f91c31feb3ef9e456653938fb2659bee8d195c6a0c65c9ea",
+      "bytes": 65104,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-website",
+      "path": "cases/byggexp-website/website/byggexp-website-cover-v2.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "c28cc4c67a95c3a9e1309580eee5c5df7b9935f862cc4a85b3df1a6604fa662c",
+      "bytes": 116334,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-website",
+      "path": "cases/byggexp-website/website/byggexp-website-full.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "9a505e7fdfbcd3f2b70cc24ebf0620df6a4496150b4ab5fbd9763b3083215ef7",
+      "bytes": 396114,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-website",
+      "path": "cases/byggexp-website/website/byggexp-website-overview.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "0fe0edf888d9511d63dd51c1dcbe9ae0be4ccfbd6ae443efb4a86f12abfacc03",
+      "bytes": 184394,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/website/dating-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "7dd34953968d0609fba3fd1027843e96018988c7e665b9b47639514bf173adf9",
+      "bytes": 67876,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/website/dating-filters.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "356ac6db11e691d05420c37de03450ac061af68e9256a77b55cf00b27c2f8237",
+      "bytes": 30414,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/website/dating-onboarding.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "b080647a4c6baac7684ff6941889c2e4f4eaf7646d22bd873466b4bf3230a616",
+      "bytes": 21536,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/website/dating-profile-ready.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "4b64b420e5bbe62413002a6354ee1306cc3e3c4208c1cefd31e4bd5538b5efaf",
+      "bytes": 25988,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/website/dating-stories.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "96269d5d23b02b8a40707f288f47106320e08c2773d43bbe3adae2fbff628365",
+      "bytes": 34132,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/website/dating-welcome.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "19114ba00972d9bd07db9cfca768259d971b010e1ca661139e421fde38cc4e7f",
+      "bytes": 43932,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-website",
+      "path": "cases/dating-website/website/datingtg-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "0027f0c8b12d11952f775c7226d29021ae4c925f1f07ab9b662d3b4529b9a0c6",
+      "bytes": 113474,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-website",
+      "path": "cases/dating-website/website/datingtg-full.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "bcedbbf34302baad2fda2da84c0f5da37773b6c14f618e9c9dd3b72528be87f3",
+      "bytes": 831796,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-website",
+      "path": "cases/dating-website/website/datingtg-overview.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "6d9d06664c6836d5529a9fc506f00042088a9ef43089fa630d60ec7f1367406e",
+      "bytes": 255114,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "enplug-real-estate",
+      "path": "cases/enplug-real-estate/website/enplug-listings-grid.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "fc8f5c79c704b8f2bca226ef18e9fd1889fef85828f58fe8bb9a0c2a9a7d8edf",
+      "bytes": 127386,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "enplug-real-estate",
+      "path": "cases/enplug-real-estate/website/enplug-listings-table.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "4d200411f19976d60a533826017af3a104e10d2ae1122b4ba0e1a9fd906a3dc2",
+      "bytes": 94890,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "enplug-real-estate",
+      "path": "cases/enplug-real-estate/website/enplug-realestate-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "ca6f2a3c8544e305e005a178a71e1de5a47f3ec4148492579812495c4e985f46",
+      "bytes": 146380,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "enplug-real-estate",
+      "path": "cases/enplug-real-estate/website/enplug-settings.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "4a9a7668a148d891198d26355bec8138fe7eef3ee8263f66ab7e195ded72e82b",
+      "bytes": 81548,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "eurostroy-snab",
+      "path": "cases/eurostroy-snab/website/eurostroy-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "61aabc5935664d86f428c6f6971fe58ad3c89dfbb27e68105310b531da084f2c",
+      "bytes": 121290,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "eurostroy-snab",
+      "path": "cases/eurostroy-snab/website/eurostroy-home.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "87f13f312532fb9a0a34403a7b7f6ad8f51b8ed7a9ff700317fadb4bbb697835",
+      "bytes": 656520,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "livewoman",
+      "path": "cases/livewoman/website/livewoman-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "d923ea7d59d4fdf3978b67ae269e2acdfbdf09c2a9a823b9ed2cbff6624ac5bc",
+      "bytes": 77342,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "livewoman",
+      "path": "cases/livewoman/website/livewoman-finish.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "f8f0e305cc0fb827f7a5e69d188660c0daafecb274c0c029846464550f7b6349",
+      "bytes": 54310,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "livewoman",
+      "path": "cases/livewoman/website/livewoman-question.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "3e663fa15e1cb25406bb7f624d2d5c55fdc1f2c07b9b1305dfa12ef6db1d7a98",
+      "bytes": 59416,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "livewoman",
+      "path": "cases/livewoman/website/livewoman-start.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "c1ec47ec8828e1e3ee6dde413b905ac37989b30eacfbfd4bc367e8c9460b2ad1",
+      "bytes": 56036,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/website/lucy-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "b48fc983d9c5da125f5f183222e81086a44119aa4dd8002b09ec86787d1c1def",
+      "bytes": 43112,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/website/lucy-create-filled.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "b54a8aa8fd2a30e1542d08378007c4398939611c799b472dda84285eb1587c95",
+      "bytes": 32584,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/website/lucy-home.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "2f03a620ad0ba80c3bfdd010ee123d5afa57fe70fda320b3408fa0314016eab3",
+      "bytes": 51050,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/website/lucy-intro.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "9b3242f1bdf3680f147b9497a5a0d76a4c970e4c98aea7f84f360ce438f42e73",
+      "bytes": 63684,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/website/lucy-moment-assigned.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "6beceaaca7b0d28e3ef7bba7b874b36c70875433e1584680d78a96197cd05961",
+      "bytes": 43358,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/website/lucy-splash.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "749bc12e4267d2341b44bb4ea24463eac212a8b514267230e94303af36609c5d",
+      "bytes": 31206,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "slon-muha",
+      "path": "cases/slon-muha/website/slon-muha-blog.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "177b926a73af137443302a96e6dba01f688313654290794d8e1a994b619bce1e",
+      "bytes": 31180,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "slon-muha",
+      "path": "cases/slon-muha/website/slon-muha-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "e6b979a14406bd8a1b10a9f4387e3493dfab180c548e35f0c205dbfed388f669",
+      "bytes": 95536,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "slon-muha",
+      "path": "cases/slon-muha/website/slon-muha-home.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "d5ec74960fbf60754c61af8d44fa60f881d3b91851b80a72deef4212645b4ad0",
+      "bytes": 75220,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "slon-muha",
+      "path": "cases/slon-muha/website/slon-muha-sites.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "4309bb7729a1cc37c07527b0339d4cd41e35a88263d3dc92077e7b488774d0c2",
+      "bytes": 89524,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "sweet-as-money",
+      "path": "cases/sweet-as-money/website/sweetas-calculator.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "1eb3b382c3b88e0a16362a2c955b811734349f298ee19d83880af77c05f33e90",
+      "bytes": 35678,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "sweet-as-money",
+      "path": "cases/sweet-as-money/website/sweetas-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "5ed7362ef3922555b5a165de17387169c9da131abb873e73d4e0c092d7506ec4",
+      "bytes": 68418,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "teplozver",
+      "path": "cases/teplozver/website/teplozver-cover-v1.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "6203a82c65db9f285f434da4f5a19ab8dbd2c28a2b73333bccce763261480f6c",
+      "bytes": 55558,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "teplozver",
+      "path": "cases/teplozver/website/teplozver-home.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "a1f6ca82905e3afd434d7bcb0c6c93b535d94baf056198f3d9af518c8514d7e9",
+      "bytes": 161222,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "teplozver",
+      "path": "cases/teplozver/website/teplozver-quiz.webp",
+      "kind": "Обложка или экран сайта",
+      "source": "Публичное портфолио / WebP",
+      "sha256": "89f859198e422662d47df393f984617fe2ffbe9bfd6bb7aaff5e493fc8bfc9ae",
+      "bytes": 61612,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "agapi",
+      "path": "cases/agapi/originals-review/f_9876918953339def.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "b59d11f889029f88f135fbc28ad79d5fe07e811e9c81e2d4472e856f7a3dd70d",
+      "bytes": 6442288,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "agapi",
+      "path": "cases/agapi/originals-review/f_9876918953339def_2.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "35c5ab0ee63d7be8aa6bbbfbb4a16dd906d40a63afc03a370e30b06f951fef56",
+      "bytes": 1563445,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "enplug-real-estate",
+      "path": "cases/enplug-real-estate/originals-review/f_119691895d29c894.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "ebe839de1dff9d95a6dc0ed72817777801370843055c5b62dccb27a3585f105d",
+      "bytes": 790802,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "enplug-real-estate",
+      "path": "cases/enplug-real-estate/originals-review/f_757691895d061671.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "5aecb13c1debb252e9da70cfec47e3219620b5b72495133693ed0b10d5bd519d",
+      "bytes": 618672,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "enplug-real-estate",
+      "path": "cases/enplug-real-estate/originals-review/f_986691895d15dfbb.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "74f6b27542b4bca4d108c716c5f9aba05ecbe56d039ca768c0073d3865cbaae9",
+      "bytes": 606979,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-mobile",
+      "path": "cases/byggexp-mobile/originals-review/byggexp-app1.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "f541664c168745bbd2231228dcdaa2820dc48fdb2136d4a31ed2ceb0435a1aa8",
+      "bytes": 906952,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-mobile",
+      "path": "cases/byggexp-mobile/originals-review/byggexp-app2.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "7fdd81ac8fdeba3c8703775f87dc537970507f88aae4d050eb12e73465687490",
+      "bytes": 366896,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-dashboard",
+      "path": "cases/byggexp-dashboard/originals-review/byggexp-admin1.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "aae988dd8ef435d178d590d6df1b1c2f15780eb5808afc6667163a55e0c330b6",
+      "bytes": 579465,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-dashboard",
+      "path": "cases/byggexp-dashboard/originals-review/byggexp-admin2.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "214e841cfa4bb3227f8933e2e1ed5fe03ee527c535a848d1497114cd92e7a777",
+      "bytes": 480399,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-website",
+      "path": "cases/byggexp-website/originals-review/ByggExp-–-time-tracking-planning-project-management-for-builders-09-05-2026_05_46_PM.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "454f78c5fa16e578b105549a9935d334b0437f1ba7d457dfd8b8cfc6d67b74f1",
+      "bytes": 7508622,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "byggexp-website",
+      "path": "cases/byggexp-website/originals-review/ByggExp-–-time-tracking-planning-project-management-for-builders-09-05-2026_05_46_PM__2.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "d49a0529db1db921c3ea243b7b1a0e35ffe1c3b959b4ecc4f99509170a350bd7",
+      "bytes": 2663019,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/originals-review/f_1566a0b1155b5d14.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "cf1266b1dcd3cb9184b8f95f4fd15ce19514f73ddf2cca44b1b41ca1c0575d66",
+      "bytes": 209623,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/originals-review/f_3706a0b115a91772.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "5109e331a6e58d72c2b6576a28787b9f884dbe431b7937bb426d98ef93877a3b",
+      "bytes": 65130,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/originals-review/f_3756a0b1157f1564.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "8f724829384d3abab597bab51bd0c12053a2226c55d00edd1a93676f9d81b4d1",
+      "bytes": 66379,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/originals-review/f_3826a0b115b374c4.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "5c165947717eb982972164178fea70331bb82721161e267256471febac1685e5",
+      "bytes": 67017,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-mini-app",
+      "path": "cases/dating-mini-app/originals-review/f_7786a0b11544035c.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "1c65cab58dc491b6bd08d60a1e8ee657286566274f8a96421cbf09438bb2e748",
+      "bytes": 94797,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-website",
+      "path": "cases/dating-website/originals-review/datingtg.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "82bf5572e24fb3c7bd1647ef8a611c059c1add6bc5234cc6d6f3b39d8d2bc4d3",
+      "bytes": 889643,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "dating-website",
+      "path": "cases/dating-website/originals-review/f_30069b00e1a99a5e.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "bf7b6e78f07c20efd01493de5488d7fcb5eb74fbd251a6987cd7bf8d2506dff6",
+      "bytes": 4085660,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "eurostroy-snab",
+      "path": "cases/eurostroy-snab/originals-review/f_788699ac7682557d.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "ef0faeb700fca4876108e8d271bc5f3a1235cfb7d0ee28f9a5f994a5beff287b",
+      "bytes": 3395540,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "eurostroy-snab",
+      "path": "cases/eurostroy-snab/originals-review/ПКФ-АСПЕКТ-СТРОЙ-12-06-2026_01_14_PM.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "838a5360e0a1f3c29d7baaba2461beaebc2f55af0f724aa6193c6bfcad767fd2",
+      "bytes": 24554270,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "livewoman",
+      "path": "cases/livewoman/originals-review/Screenshot 2026-12-06 at 13.16.15.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "133632fe97dc0a6e6726d5fb44b652b7f1a04def4f9f3bfc58f4216eaf5ea316",
+      "bytes": 202799,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "livewoman",
+      "path": "cases/livewoman/originals-review/Screenshot 2026-12-06 at 13.17.12.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "d1576985d4c44521e51c645d77982d0bc9a823bae8c78faa59f1aae9bed80c0c",
+      "bytes": 279685,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "livewoman",
+      "path": "cases/livewoman/originals-review/Screenshot 2026-12-06 at 13.17.37.png",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "7aa67cf7c4cf392f3aec1249fc9676065a2fb6be18fc24c4856d99c31a273103",
+      "bytes": 272085,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "slon-muha",
+      "path": "cases/slon-muha/originals-review/s11-slon-muha-v2.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "c20128cf9acb741c14b69ffc55d5ae20779fb0ef034e557074baca52b5849e13",
+      "bytes": 299369,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "slon-muha",
+      "path": "cases/slon-muha/originals-review/shot-slon-muha-blog.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "ae8a368738b00cfc7b5aee1e61484f29491b95b2a6833e43b8d9696a0ebe24ca",
+      "bytes": 51153,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "slon-muha",
+      "path": "cases/slon-muha/originals-review/shot-slon-muha-home.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "ee3f77a903d9ee33720db8a1d9500e00d924d79c23c0dbb31da66778f9146e40",
+      "bytes": 105879,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "slon-muha",
+      "path": "cases/slon-muha/originals-review/shot-slon-muha-sites.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "bec5f1cfabca0e89148b37a2be6545906aef77657250b0b1ed3fcada4b2bb4ab",
+      "bytes": 123331,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "sweet-as-money",
+      "path": "cases/sweet-as-money/originals-review/f_694691897ddb345c.jpg",
+      "kind": "Исходное изображение, проверить перед публикацией",
+      "source": "Публичное портфолио / исходники",
+      "sha256": "cd292ff7ff5f42c3db516c0e9fc297a83b897172a059f1bac77e6539cd4d89d8",
+      "bytes": 295977,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/01-splash.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "e3517502b04da3391be055373cbaece026e29a42b197547254e8034f98cfafce",
+      "bytes": 715248,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/02-onboarding.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "c56b441dc7cd727c78ea0c59cd8c014ca4d94c88c897daf3ae0f8e65254e23af",
+      "bytes": 618757,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/03-intro.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "bc03a97c60cbea1a77179279b43fa8a2d83438ce7e400cdbdddd65c9f334ce06",
+      "bytes": 868650,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/04-home.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "2092b66c1fafd51d24df696a677907afaf2d2e574e2783dbfa9208a10f02121a",
+      "bytes": 824055,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/05-create-empty.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "bca886b2e5f1e11cf84d5bbb1abb1744c112db0de7fa691e23c15b22265d5d7d",
+      "bytes": 459114,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/06-create-filled.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "63531f050d94c9a9f0aaaf11d444b0102491d40f8593582d50482b8f37261caa",
+      "bytes": 547311,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/07-lucy-dialog.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "adc40655c1d0d6192972444b3bcbb537f8c550f476e995feb77d2f067c03ead9",
+      "bytes": 276797,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/08-ai-refinement.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "678f8243011990702510341f592d4772f6d3f66a5ce0772ef658f830b670c354",
+      "bytes": 653759,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/09-moment-assigned.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "c37eef9fd4dc96711395f7162607c615ba986589038d4fc0373f43c58153faa7",
+      "bytes": 632489,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/10-waiting.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "88284d4f6cb3cd098e9049a6fab5c51339bcbf7f4b7da6e10f27a11f0e01e5f1",
+      "bytes": 583344,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/11-history.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "194bc34296cb4c3381ee84a2e59bc8e4f7a0a1181ef7bc173bb8d80874cbdc13",
+      "bytes": 686709,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/12-rules.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "74d3a8633a4c7cd3b4e2252b0d9994f7cd9be5d6289e8ce5323112a30d8c7235",
+      "bytes": 600567,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "lucy-moment",
+      "path": "cases/lucy-moment/originals-review/overview.png",
+      "kind": "Исходный экран, проверить перед публикацией",
+      "source": "Lucy Moment / исходные экраны",
+      "sha256": "575d5e6de147940792600f5970fc3fb269aceb9ba818c08ffa27a2318c5a850a",
+      "bytes": 1020782,
+      "review_before_publish": true,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "teplozver",
+      "path": "cases/teplozver/agency-variants/s10-teplozver.jpg",
+      "kind": "Вариант обложки",
+      "source": "Тема «Слон и Муха»",
+      "sha256": "3da7a2f51aadee03b095132a4433a0dc1ec70caab435086af8c71d3c166f2614",
+      "bytes": 52592,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "teplozver",
+      "path": "cases/teplozver/agency-variants/s10-teplozver-v2.jpg",
+      "kind": "Вариант обложки",
+      "source": "Тема «Слон и Муха»",
+      "sha256": "e5454bbf4b6f34f57e7164df0aef075023ecf274ef6aad2a67e60c8ddf37912b",
+      "bytes": 48692,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    },
+    {
+      "case": "teplozver",
+      "path": "cases/teplozver/style-references/teplozver-reference.jpg",
+      "kind": "Утверждённый образец обложки",
+      "source": "Референсы оформления",
+      "sha256": "e0acc8e540b3cba8c267c18c666763275e7a5eaa60a0b2de92bbcebee861b3ba",
+      "bytes": 259924,
+      "review_before_publish": false,
+      "stored_in_existing_folder": false
+    }
+  ],
+  "exact_duplicates": [
+    {
+      "case": "slon-muha",
+      "source": "Тема «Слон и Муха»",
+      "filename": "s11-slon-muha.jpg",
+      "same_as": "cases/slon-muha/originals-review/shot-slon-muha-home.jpg"
+    },
+    {
+      "case": "slon-muha",
+      "source": "Тема «Слон и Муха»",
+      "filename": "s11-slon-muha-v2.jpg",
+      "same_as": "cases/slon-muha/originals-review/s11-slon-muha-v2.jpg"
+    },
+    {
+      "case": "slon-muha",
+      "source": "Референсы оформления",
+      "filename": "slon-muha-reference.jpg",
+      "same_as": "cases/slon-muha/originals-review/s11-slon-muha-v2.jpg"
+    }
+  ]
+}
