@@ -1,0 +1,20 @@
+TITLE (after 'You will get')
+your existing website migrated to WordPress with URL mapping
+
+TIER
+Starter | $600 | 10 days | 1 revision
+WordPress Migration
+Migrate a small website to WordPress with a URL map and redirects.
+
+REQUIRED INPUTS
+Provide the current site URL, the pages to move, a content export or source access, and access to the target WordPress site through a secure method. Include any URLs that must remain unchanged.
+
+PROJECT SUMMARY
+I’ll migrate up to 10 existing pages to WordPress, including text, images and main sections. I’ll rebuild them with a ready-made theme or editable blocks and set up the menu. I’ll keep existing URLs where possible and add page-to-page 301 redirects where URLs change. Before launch, I’ll check mobile layouts, links and URL mappings. Includes a list of old and new URLs. A redesign, online store, user and order migration, complex forms and integrations are excluded.
+
+PROJECT STEPS
+Migrate the site and verify redirects
+I map the old URLs, move the agreed pages, and check the new pages, forms and redirects.
+
+GALLERY
+01-cover.png (English)

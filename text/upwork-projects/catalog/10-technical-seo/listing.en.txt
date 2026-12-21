@@ -1,0 +1,21 @@
+TITLE (after 'You will get')
+technical SEO setup for up to 10 WordPress pages
+
+TIER
+Starter | $120 | 4 days
+WordPress Technical SEO
+Technical SEO updates for up to 10 agreed WordPress pages.
+
+REQUIRED INPUTS
+Site URL, page list, WordPress access and facts for schema. Search Console access is needed only if its data needs review. Do not share passwords in the order form.
+
+PROJECT SUMMARY
+I’ll update titles and meta descriptions for up to 10 agreed WordPress pages and check canonicals, indexing rules and the XML sitemap. I’ll fix straightforward settings issues, configure one relevant schema type on a shared template if supporting data is available, and check two representative pages for speed. Where possible without rebuilding the theme, I’ll make up to two simple performance fixes. You’ll get a change log and the validation results. Copywriting, ongoing SEO, complex template changes and ranking or speed-score guarantees are not included.
+
+PROJECT STEPS
+Review agreed pages
+Apply SEO and eligible speed fixes
+Validate and report changes
+
+GALLERY
+01-cover.png (English)

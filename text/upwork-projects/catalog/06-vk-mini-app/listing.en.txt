@@ -1,0 +1,20 @@
+TITLE (after 'You will get')
+a VK Mini App to capture customer inquiries
+
+TIER
+Starter | $720 | 10 days | 1 revision
+VK Inquiry App
+Two screens, a form with up to five fields, and notifications to one inbox.
+
+REQUIRED INPUTS
+Share service copy and logo, form fields, optional design, compatible HTTPS hosting, and your VK app and email provider setup. Do not send passwords or tokens in the order form.
+
+PROJECT SUMMARY
+I’ll build a two-screen VK Mini App: one screen presents a service, and the other collects inquiries through a form with up to five fields. Users see a confirmation and one recipient gets the inquiry through your email provider. I’ll use your supplied design or standard components, configure the app in the VK Mini Apps dashboard and test on iOS and Android. Includes one revision, source code and setup notes. Custom design, accounts, CRM, payments, booking, hosting fees and publication in VK’s app directory are excluded.
+
+PROJECT STEPS
+Build, connect email, and test
+I confirm the form fields, build both screens, verify email delivery and test on iOS and Android before handing over the code.
+
+GALLERY
+01-cover.png (English)

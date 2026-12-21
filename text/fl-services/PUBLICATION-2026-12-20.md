@@ -24,3 +24,16 @@ https://www.fl.ru/uslugi-freelancera/54217/sdelayu-telegram-mini-app-dlya-priema
 Шестая карточка, статус «На проверке». 36 000 ₽ гонорар, 46 800 ₽ для клиента, срок 10 дней. 
 https://www.fl.ru/uslugi-freelancera/54220/sdelayu-mini-prilozhenie-vkontakte-dlya-priema-zayavok.html
 Текст и обложка: `catalog/06-vk-mini-app/`. Остальные карточки не изменялись.
+
+## WordPress, WooCommerce, аудит и SEO
+
+Все четыре услуги отправлены отдельно с обложками. Статус каждой после отправки: «На проверке». Согласованные цены сохранены как цены для покупателя; фактический гонорар указан отдельно.
+
+| Услуга | Гонорар | Цена покупателя | Срок |
+|---|---:|---:|---:|
+| [Перенос до 10 страниц на WordPress](https://www.fl.ru/uslugi-freelancera/54299/perenesu-do-10-stranic-na-wordpress.html) | 23077 ₽ | 30000 ₽ | 10 дн. |
+| [Магазин WooCommerce до 30 товаров](https://www.fl.ru/uslugi-freelancera/54300/sozdam-internet-magazin-na-woocommerce-do-30-tovarov.html) | 34615 ₽ | 45000 ₽ | 14 дн. |
+| [Технический аудит сайта](https://www.fl.ru/uslugi-freelancera/54301/provedu-tehnicheskiy-audit-sayta-2.html) | 4615 ₽ | 6000 ₽ | 3 дн. |
+| [SEO до 10 страниц](https://www.fl.ru/uslugi-freelancera/54302/nastroyu-seo-dlya-sayta-do-10-stranic.html) | 5000 ₽ | 6500 ₽ | 4 дн. |
+
+Тексты и обложки: catalog/07-wordpress-migration, catalog/08-woocommerce-store, catalog/09-website-audit, catalog/10-technical-seo. Ранее отправленные карточки не менялись.

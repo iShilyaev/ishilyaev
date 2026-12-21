@@ -8,20 +8,20 @@ SEARCH TAGS
 React, Next.js, TypeScript, Bug Fix, Debugging
 
 TIERS
-Starter | $95 | 3 days | 1 revision
+Starter | $90 | 3 days | 1 revision
 One UI Bug
 Fix one reproducible UI bug on one screen.
 
-Standard | $175 | 5 days | 1 revision
+Standard | $180 | 5 days | 1 revision
 One Broken Flow
 Fix one form or upload flow across the UI and existing API.
 
-Advanced | $295 | 7 days | 2 revisions
+Advanced | $300 | 7 days | 2 revisions
 Two Related Bugs
 Fix up to two related bugs and test the affected flow.
 
 OPTIONAL ADD-ON
-One automated regression test in your existing test suite | $65 | +2 days
+One automated regression test in your existing test suite | $60 | +2 days
 
 REQUIRED INPUTS
 1. Describe what happens, what you expected, and the exact steps to reproduce.

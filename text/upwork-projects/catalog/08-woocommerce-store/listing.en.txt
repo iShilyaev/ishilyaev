@@ -1,0 +1,21 @@
+TITLE (after 'You will get')
+a WooCommerce store with up to 30 products
+
+TIER
+Starter | $900 | 14 days | 1 revision
+WooCommerce Setup
+A WooCommerce store on an existing theme with up to 30 simple products.
+
+REQUIRED INPUTS
+A product spreadsheet with prices, descriptions and photos, logo and store details, WordPress and hosting access, and your chosen payment and shipping services. Do not post passwords in the order form.
+
+PROJECT SUMMARY
+I’ll set up a responsive WooCommerce store using an existing WordPress theme. I’ll configure the catalog, categories, product pages, cart and checkout, then add up to 30 simple products from one ready-to-use spreadsheet. Includes one payment and one shipping method if compatible extensions and active accounts are available. I’ll test one order and provide a short guide. Custom design, variable products, ERP integration and paid licenses are not included.
+
+PROJECT STEPS
+Set up the store
+Import products and configure checkout
+Test an order and deliver the guide
+
+GALLERY
+01-cover.png (English)

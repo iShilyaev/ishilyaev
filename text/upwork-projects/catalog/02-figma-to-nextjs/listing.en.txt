@@ -8,20 +8,20 @@ SEARCH TAGS
 Figma, Next.js, React, TypeScript, Responsive Design
 
 TIERS
-Starter | $125 | 4 days | 1 revision
+Starter | $120 | 4 days | 1 revision
 One Section
 Build one responsive Figma section in React and Next.js.
 
-Standard | $275 | 7 days | 2 revisions
+Standard | $270 | 7 days | 2 revisions
 Landing Page
 Build one Figma landing page with up to five sections.
 
-Advanced | $495 | 10 days | 2 revisions
+Advanced | $510 | 10 days | 2 revisions
 Two Pages
 Build up to two Figma pages with up to eight sections total.
 
 OPTIONAL ADD-ON
-One additional static section on an included page | $65 | +2 days
+One additional static section on an included page | $60 | +2 days
 
 REQUIRED INPUTS
 1. Provide the Figma design with view access and identify the frames in scope.

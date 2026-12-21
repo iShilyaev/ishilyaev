@@ -8,20 +8,20 @@ SEARCH TAGS
 WordPress, Elementor, Gutenberg, Landing Page, Responsive Design
 
 TIERS
-Starter | $399 | 6 days | 1 revision
+Starter | $390 | 6 days | 1 revision
 Starter Landing
 One editable page with up to three sections using your design and assets.
 
-Standard | $549 | 9 days | 2 revisions
+Standard | $540 | 9 days | 2 revisions
 Lead Capture
 Up to five sections and one email inquiry form.
 
-Advanced | $749 | 12 days | 2 revisions
+Advanced | $750 | 12 days | 2 revisions
 Full Landing
 Up to seven sections, email form, and launch on your hosting.
 
 OPTIONAL ADD-ON
-One additional editable content section | $85 | +2 days
+One additional editable content section | $90 | +2 days
 
 REQUIRED INPUTS
 1. Share your design or reference layout, final copy, logo, and images you have the right to use.

@@ -8,20 +8,20 @@ SEARCH TAGS
 REST API, API Integration, React, Next.js, Node.js
 
 TIERS
-Starter | $149 | 4 days | 1 revision
+Starter | $150 | 4 days | 1 revision
 Read Data
 Connect one GET endpoint and show loading and error states.
 
-Standard | $275 | 7 days | 1 revision
+Standard | $270 | 7 days | 1 revision
 Read and Write
 Connect up to two existing endpoints in one workflow.
 
-Advanced | $425 | 10 days | 2 revisions
+Advanced | $420 | 10 days | 2 revisions
 Server Integration
 Connect up to three endpoints and add one Node.js server route.
 
 OPTIONAL ADD-ON
-One extra GET endpoint on the same screen and API | $85 | +2 days
+One extra GET endpoint on the same screen and API | $90 | +2 days
 
 REQUIRED INPUTS
 1. Share the API documentation, endpoints and methods in scope, and sample request and response payloads.

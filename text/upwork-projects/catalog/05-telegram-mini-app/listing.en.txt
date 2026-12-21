@@ -1,0 +1,21 @@
+TITLE (after 'You will get')
+a Telegram Mini App to capture customer inquiries
+
+TIER
+Starter | $720 | 10 days | 1 revision
+Telegram Inquiry App
+Two screens, a form with up to five fields, and notifications to one chat.
+
+REQUIRED INPUTS
+Service copy and logo, form fields, optional design, your existing bot, destination chat and compatible HTTPS hosting. Please do not post passwords or tokens in the order form.
+
+PROJECT SUMMARY
+I’ll build a two-screen Mini App that opens from your existing Telegram bot’s menu. One screen presents your service; the other collects inquiries through a form with up to five fields. Users see a confirmation, and one designated Telegram chat receives a notification. I’ll use your supplied design or standard components, deploy to your compatible hosting and test on iOS and Android. Includes one revision, source code and setup notes. Custom design, an admin dashboard, CRM, payments, booking and hosting fees are excluded.
+
+PROJECT STEPS
+Confirm the flow and form
+Build the app and connect the chat
+Deploy, test and hand over
+
+GALLERY
+01-cover.png (English)
